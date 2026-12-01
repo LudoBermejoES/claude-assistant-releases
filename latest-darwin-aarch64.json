@@ -1,11 +1,11 @@
 {
-  "version": "0.1.7",
-  "notes": "- The \"what now\" explanation says what the item is and who is waiting for you, instead of notes\n  about how the list was ordered.",
-  "pub_date": "2026-12-01T12:48:39Z",
+  "version": "0.1.8",
+  "notes": "- **Check again** on mail, Slack and other inbox reminders: it re-reads just that source and tells\n  you whether it is still pending; an answered mail leaves the list.",
+  "pub_date": "2026-12-01T13:22:53Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9Mb3l2a29MZ2lBYXhLb2crOW5va2xYRlR1YzM5Q2k1QnZRWnN2WlJ5RWNkNW0vVmI0bU5JTkVXM0JWQkwrR1pmcnhkRXA0SnB5SEJhTWI4dFFUSVZaU0E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTI5MzE2CWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjcKSHoxNDc3ZlU1d3F0WDE3VVdURW80aTlGMEFsem9ZVXV4c0NBcE5rM0RBdm93RnFRSXBRTjZXdzJJaEV3SjVodGdHOFBwWWc3U2R6ajg2N0swVUdmQUE9PQo=",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.7_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzE5RWV0RHZZN0xoZzcwcTFXWSt1MG5UdFFhTm1vTkVXRWQ5R0cvT0hpRVUyditFVzM4djdqSjBKV2Z2c1NQSGNlTEFmSUdoRVBibnJCZzVDYUxoSndJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTMxMzY5CWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjgKeGpySXFsOWdOV1d5K2VpTGVmQVNVS2pZZWVvRUc3L083ZzRydkxaekJVUnp0YUVpS0pJcmE3Y05RNGR3TlVCOUl3dnExSkRVS3ZuZWpWVWZtcVU2QWc9PQo=",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.8_darwin-aarch64.app.tar.gz"
     }
   }
 }

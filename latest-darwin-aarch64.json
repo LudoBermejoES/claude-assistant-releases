@@ -1,11 +1,11 @@
 {
-  "version": "0.1.11",
-  "notes": "- **Check again** no longer waits ~40 s to list your connectors first.\n- The mascot's chat has **New conversation** to start clean (the old one stays in Claude Code's\n  history).",
-  "pub_date": "2026-12-01T14:07:29Z",
+  "version": "0.1.12",
+  "notes": "- **Screenshot tool**: Claude (the chat, or a Claude Code session with the app connected) can ask\n  the app for a picture of the dashboard or the mascot.\n- **Log file** in `~/Library/Logs/com.ludobermejo.claude-assistant/` with jobs, inbox reads,\n  checks, chat errors and Toggl sends, to see what happened.",
+  "pub_date": "2026-12-01T14:20:08Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzBmV3Y2Sk5WQ3AwVHJ1Rnh5SDAzQ2hDZUU0QzBrQzVJdTgxTHNSTnROcVhkb0dzQzd5MUtKYnU1aEp6cmxNeG5FMmxra3BMSG1wZkNQL1BNeHo4TlFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTM0MDQ2CWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjExCmxiZUIzMWtrbDIrRldNQmFqS3lCOWxabTd2bEsyQjJEMjM0UlVUS1ZGVU9Dc2hldE8ybkN1SXhCNWpuV1dJQVdrUkFuNmpHNzNZSVY5UTlzcTJPYkJnPT0K",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.11_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzhtS3FKNTBIVkV2VFdJamhrZW5yU2hDNlg2ZEpQeVRhZzVoZjJYelNBSGV5aWxNdlgrT2pIcnhkNFpWY01zQjFzVEc4QlZ4QlZXa2hCRjhVMlpaWVFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTM0ODA0CWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjEyCnFodUdOL3BtUmQrcDA1eHVXZ0kwZDNRang3cTRUYXV0ZXlWM1JJay9MMmRNWThUbWk0Z1FXWUJHc01SZm5NUEhpVWJzb1JxVjNXMVIzOU5ZVU9OdER3PT0K",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.12_darwin-aarch64.app.tar.gz"
     }
   }
 }

@@ -1,11 +1,11 @@
 {
-  "version": "0.1.4",
-  "notes": "- Gmail and Calendar pages of your Teimas account (the title shows @teimas.com) count as Teimas time\n  automatically.",
-  "pub_date": "2026-12-01T11:45:44Z",
+  "version": "0.1.5",
+  "notes": "- **Discard** in the mascot bubble and the Now card: a task is closed; a reminder, mail or meeting is\n  hidden for good. \"Dismiss for now\" is now **Not today**.\n- The assistant chat keeps Claude Code started, so the first message answers in seconds instead of\n  about 30.",
+  "pub_date": "2026-12-01T12:08:32Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzVyWnl4aHRCMzcxSTA0TEdZenl3aHR0Vy90dW8rV0RKeG0wb1BLM2hYTm5JNVRRM0FrcVNESXNaUDlPd0NaQkdySjNma1NBMmtIOWFTMERHLzArZHdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTI1NTQxCWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjQKeHRTOHRBa3BuWVkrdjlVTG5vSnA2NjFOOFJxL3g3c281R2xaWS9QQ2JqY1hQL1FNS1ZvUHRkbTJtQ1pmUVJPcHlQNEZQQVpOcVl1cDBsaEFlOGlhQWc9PQo=",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.4_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9Mb3c2TkhOTGRNdEg0Yk0xRmRSMW5WZGdhVC9SR25ETWQrdlM3dENjMjNMeUhrYThJNVpKcEduUzZmREtPSGY0RmwyelhDV2dGMzJ6V2NyTWNmNnBlN0FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTI2OTA4CWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjUKdTZNOEFETzZaaE1hSk1JQkpIdUsrb1pFYkk5SFlrVVowTklBdXUrSml0bmZjbFZTQmZuT2pvRU8rYWRMaG1DZXRSSzNYd1hyK3puaVNsdzRZendzQWc9PQo=",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.5_darwin-aarch64.app.tar.gz"
     }
   }
 }

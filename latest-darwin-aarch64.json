@@ -1,11 +1,11 @@
 {
-  "version": "0.1.15",
-  "notes": "- Time & activity: Teimas / Personal / Don't track take effect at once (they used to wait for\n  Toggl for up to half a minute with no sign of life).",
-  "pub_date": "2026-12-01T15:02:59Z",
+  "version": "0.1.16",
+  "notes": "- Claude can update the app for you (MCP tool `update_app`): after a release, no more Settings \u2192\n  Check for updates.",
+  "pub_date": "2026-12-01T15:10:54Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzRKZTF4WmtpT3pkODY0aUtpZ01XWHVpcE9jVGtlb2VXMThhUi9qYTF1c3lTMVlMcDdQTy9GV2drWFdwWW40ZFhyeGdDa0twZmtlajVVL2tlano3RFFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTM3Mzc2CWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjE1CjJGOS9VUkpkUGJWNk5CbzlwOVR4YnlMRWZ1V1MreXFMMUlncDMwRGt4eEFEd0MzQ2xYQjVBSnIzSWpFZzJwMGZZVVJuOXdJajdHZEpyM04vMzdTNkNBPT0K",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.15_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzNKV3BZckpMNU5GR1k4M2xmYlY3VUZQMFZGaTNYT0ZuVXN4QWR3a2p1bFlaT2VPenJRa1hERm5QVUlTcnJrZzIwL0lvZlN2cVV3UHZyR0g4S28wSlFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTM3ODUxCWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjE2CnpyUE9zdjRPVjVlTW5BRFo4UjVyMmZQNmNGTFg0ZWVQMmdPdUk5UW9LM0hpSC8wdmFiZGFsTTE0SlVYRGw4K3pnY3A1OUs2eEFaTmVXMDhmcWc1MEJnPT0K",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.16_darwin-aarch64.app.tar.gz"
     }
   }
 }

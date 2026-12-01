@@ -1,11 +1,11 @@
 {
-  "version": "0.1.1",
-  "notes": "- Right-click the assistant for a menu: what to do now, talk to Claude, open the dashboard, hide\n  the assistant, pause activity, and quit.\n- A Quit button in the dashboard, for when the menu-bar icon is hidden.\n- New app icon: Pancracio.",
-  "pub_date": "2026-12-01T10:11:43Z",
+  "version": "0.1.2",
+  "notes": "- Inbox rules: say what is not incoming work for you (\"ignore what is labelled SupportBee\", a sender,\n  words in the subject), from an inbox item's menu, in Settings \u2192 Inbox rules, or by asking Claude.\n  Matching items disappear from the inbox, Now, Today and reminders.\n- Emails and other items open with a click wherever they are shown, and links in Claude's messages\n  are clickable.\n- Task sync with Jira keeps the issue key (TDL-12) as the task's reference.",
+  "pub_date": "2026-12-01T10:39:37Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbytXMUEwSVlGWDlpM2VpaEtJY3VsdmduVCs3Y0s0ZUlHSDVtOEludVh5RWx6UFVxQXc1eFIvTGVBeVZzUXU3UEdvNlBOdXFrZ0FsUm1BbVpaQlZlSEFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTE5ODYxCWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjEKbkdVTThyNy8ycGVvY2lWME9MSGNsU2JRdzZ6UlV6UmlkZG5MaGN5bzlUY0R1VnJvMURab2ZybGFqaCtBM2J1MWRYVTFEdHpsYzVmczR3WkhpZnVGQnc9PQo=",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.1_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9Mby9oOGVSNTRVS1p5c1lTVWtXbzJZc2FwTHZ3TkpBUTdLSjZzaHdTZ1hWcEVjK0s1NGFrYTZ3VmdkdnZtZnpRRVAyKzFVZGI2SS9rcHZYTVNLRmRMUXc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTIxNTU5CWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjIKUHJ3MXd6d243NlI3aHYrWEVuZmdCNjl1a0xOUUcvdUxvSGExS29kN3Frck9FdTdOM01kUVptd0tIQlhRbTZ0QnRMdWdCdlRtck5URFVBTml0Q2pzQWc9PQo=",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.2_darwin-aarch64.app.tar.gz"
     }
   }
 }

@@ -1,11 +1,11 @@
 {
-  "version": "0.1.21",
-  "notes": "- Mails from your personal Gmail account open in one click too (they had no link).",
-  "pub_date": "2026-12-01T16:46:07Z",
+  "version": "0.1.22",
+  "notes": "- Personal Gmail links, for real: the app builds them itself.",
+  "pub_date": "2026-12-01T17:04:06Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbytPbmFRRHNwS2llRzhKS2FXNnp2YnBkcXRiL01ZWk5FWnRuL0RtVXZRRFdka25RMmJwRTJKdU1TdHZyaHVBN29veTc5OTNCUGtYaVAyaWZCcThhd3c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQzNTUzCWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjIxCnJueWI2aWFMRFFzRWhyUW5jdFRsSmI1QUpSdlRNK2NaRGtaTVp5Uk5qcVFJb0l1Q0FsUCtKTk9XQThYTm1lL0VzMUExVDVPZHdsZEVJb2h4c0ZzZkR3PT0K",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.21_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzZsMFJ3Y2J5bUl0SzdmRmFiUGU1Q2s1YW1XTXNHU0NlSVluNVc1NHRJRXRXa2ROZ1dMNnpHMHZJdVJWNkRKYlpoUnhpN2p4MDhZSmZHRXN2OTNQM2drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQ0NjMzCWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjIyCkVaamRuT1I2cVZzbVpWaTh3bjhWV1Z0QnFWdHFsck1rSjV5TzNRMkRSL1NubVZlMlhuQnZlaGxQRVcrT2tGS1AvcjNwbmRkVHRsK3dEWlRyRXVHQUN3PT0K",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.22_darwin-aarch64.app.tar.gz"
     }
   }
 }

@@ -1,11 +1,11 @@
 {
-  "version": "0.1.20",
-  "notes": "- Tasks from your notes to self get a clean title (capitalization and obvious typos fixed).",
-  "pub_date": "2026-12-01T16:04:24Z",
+  "version": "0.1.21",
+  "notes": "- Mails from your personal Gmail account open in one click too (they had no link).",
+  "pub_date": "2026-12-01T16:46:07Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzJrMGpBQ0ZwYmp6SUNTZmRrK3ljV2toWmNjWUFHTEdlYytUUEZtOFRGaTFSMTIrZVFEOEdnYjhvUmZpdy8yZytJZXJWWkxxcTBzRVd1UXZLNEdmcnc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQxMDYxCWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjIwClNjbXlHNnZaT0xkUkNUQlpzb0VaWjZHWkpjSytyNTBkRWlZc1JpK3dFNi85MzI5clFTQnlYOGtaNzA0LzRoQ3I5eGRvbE1yeDV1eTZBWkErVUdqdEFnPT0K",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.20_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbytPbmFRRHNwS2llRzhKS2FXNnp2YnBkcXRiL01ZWk5FWnRuL0RtVXZRRFdka25RMmJwRTJKdU1TdHZyaHVBN29veTc5OTNCUGtYaVAyaWZCcThhd3c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQzNTUzCWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjIxCnJueWI2aWFMRFFzRWhyUW5jdFRsSmI1QUpSdlRNK2NaRGtaTVp5Uk5qcVFJb0l1Q0FsUCtKTk9XQThYTm1lL0VzMUExVDVPZHdsZEVJb2h4c0ZzZkR3PT0K",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.21_darwin-aarch64.app.tar.gz"
     }
   }
 }

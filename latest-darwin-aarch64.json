@@ -1,11 +1,11 @@
 {
-  "version": "0.1.17",
-  "notes": "- Time while the browser is in front goes to the page you are on, not to a bare \"Edge\".\n- Browser extension 0.3.4 (reload it in the browser): reconnects to the app every 10 s and keeps\n  visits while the app is closed or updating, then sends them with their real time.\n- Claude can add time rules (\"Slack always Teimas\", \"the bare browser: don't track\").",
-  "pub_date": "2026-12-01T15:33:16Z",
+  "version": "0.1.18",
+  "notes": "- Toggl is called once per interval (Settings \u2192 Activity, 15 minutes by default), never right\n  after a restart or a click, to stay within Toggl's hourly limit. \"Send to Toggl\" still sends now.",
+  "pub_date": "2026-12-01T15:43:29Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzBJTEFVc05BMTdNRWZOWkR5ajROTlF2MHJjZGY3SW5PQXlPV0JCcHpiVW9tWVBtWnBpa25kTnZhemhDMG5rQkdYT1NWZ25oUmN5cjBUK3FvaHpMSWdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTM5MTkxCWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjE3Ck8rL1RHa0s5Q0Y5ellpeG1PdGxqcHdBVGR1TzhPK2Q0SmE1SVlic3VjK0NLeHJWV1hHa0FSeW1PS2NzZmh1V0k3NzBDcDlEY3dTbmVNek9QZDAxQUFnPT0K",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.17_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9Mby9RdDBFR2RsQ21QSzZrbGlVZE1BWmV4S0dpaEdFWFQ5OVNPdVdsUkt4aWpxaW5BbFBjWXdGY01KQVIwRUppUHVLVEwxN1psSFRzSjJaOENROWlEOWdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTM5Nzk1CWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjE4CmQ4Q2lNZmRLdDQ0UEg0elhyWEw1c3lNZEtjRHdWSERFRGhuQklRdmFGcnVMOGhUc3FGY3F1VXNUd2tlQTEwaHo0dDJtdjZ0SE5JM1orVlcvSk1NR0NnPT0K",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.18_darwin-aarch64.app.tar.gz"
     }
   }
 }

@@ -1,11 +1,11 @@
 {
-  "version": "0.1.8",
-  "notes": "- **Check again** on mail, Slack and other inbox reminders: it re-reads just that source and tells\n  you whether it is still pending; an answered mail leaves the list.",
-  "pub_date": "2026-12-01T13:22:53Z",
+  "version": "0.1.9",
+  "notes": "- **Apply** a dry run: when Tidy inbox (or another job) proposes changes, the mascot and the\n  dashboard offer to apply exactly those.\n- **Discard** hides a conversation until you answer it: a Slack DM no longer comes back with each\n  new message, and shows again after your reply.",
+  "pub_date": "2026-12-01T13:37:14Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzE5RWV0RHZZN0xoZzcwcTFXWSt1MG5UdFFhTm1vTkVXRWQ5R0cvT0hpRVUyditFVzM4djdqSjBKV2Z2c1NQSGNlTEFmSUdoRVBibnJCZzVDYUxoSndJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTMxMzY5CWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjgKeGpySXFsOWdOV1d5K2VpTGVmQVNVS2pZZWVvRUc3L083ZzRydkxaekJVUnp0YUVpS0pJcmE3Y05RNGR3TlVCOUl3dnExSkRVS3ZuZWpWVWZtcVU2QWc9PQo=",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.8_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzljTHNEemRCTEN1TFJDVDhDN3RpZ2tYZTAxbjZxTkJVZjJQcGozaTlsUkJOVGtBSWhrRDcxeWt2V2RSdmw4OHVkeHFIeDVWQkY4ODFZbU5vNGc3bVFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTMyMjIwCWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjkKaCtWM2VoOUZpTisvNDYzYVRFdDhWUzU0NFBtZkdIREVsUEJaL1NHRWV0cEJBb2ZMbEkzMXdrSnIybGNvQ0dYeGRZTEVsUHBsaUdFOHMveTFsU2t5Q1E9PQo=",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.9_darwin-aarch64.app.tar.gz"
     }
   }
 }

@@ -1,11 +1,11 @@
 {
-  "version": "0.1.19",
-  "notes": "- **Notes to self**: a mail you send only to yourself becomes a task (once), and the mascot tells\n  you.\n- **Follow-ups**: when a mail you sent asking something gets no answer for 3 days (Settings \u2192\n  Inbox), Now reminds you to ask for an update.",
-  "pub_date": "2026-12-01T15:52:49Z",
+  "version": "0.1.20",
+  "notes": "- Tasks from your notes to self get a clean title (capitalization and obvious typos fixed).",
+  "pub_date": "2026-12-01T16:04:24Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzJjcUwxQmlYSnZpM3AyRDJRUEh5WXRtVWlteUp1cjhaQnpwN083ZCtnZTVta0VUa00rRnkwNWNqQm0wZ0grMWNkV1ZoUHZheEtPMXlDQ1BqR2ExYlE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQwMzY1CWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjE5CmViNHpJL2lweDAwcUtoeUpOYTBVcjA2U2daME9SV2lTbEZoME0za2xJU2RZOHZOckk0R3crY1FzTnU2Vmc1MkJJdWZlUHpDSmx6dnI3L0ExNHQ1K0FBPT0K",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.19_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzJrMGpBQ0ZwYmp6SUNTZmRrK3ljV2toWmNjWUFHTEdlYytUUEZtOFRGaTFSMTIrZVFEOEdnYjhvUmZpdy8yZytJZXJWWkxxcTBzRVd1UXZLNEdmcnc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQxMDYxCWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjIwClNjbXlHNnZaT0xkUkNUQlpzb0VaWjZHWkpjSytyNTBkRWlZc1JpK3dFNi85MzI5clFTQnlYOGtaNzA0LzRoQ3I5eGRvbE1yeDV1eTZBWkErVUdqdEFnPT0K",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.20_darwin-aarch64.app.tar.gz"
     }
   }
 }

@@ -1,11 +1,11 @@
 {
-  "version": "0.1.2",
-  "notes": "- Inbox rules: say what is not incoming work for you (\"ignore what is labelled SupportBee\", a sender,\n  words in the subject), from an inbox item's menu, in Settings \u2192 Inbox rules, or by asking Claude.\n  Matching items disappear from the inbox, Now, Today and reminders.\n- Emails and other items open with a click wherever they are shown, and links in Claude's messages\n  are clickable.\n- Task sync with Jira keeps the issue key (TDL-12) as the task's reference.",
-  "pub_date": "2026-12-01T10:39:37Z",
+  "version": "0.1.3",
+  "notes": "- When Claude needs your permission (for example to accept a calendar invitation), the assistant now\n  always asks you with Allow / Deny instead of letting Claude Code's automatic mode refuse it.\n- Time sent to Toggl uses readable app names (\"Orca\", not com.stablyai.orca).",
+  "pub_date": "2026-12-01T11:35:07Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9Mby9oOGVSNTRVS1p5c1lTVWtXbzJZc2FwTHZ3TkpBUTdLSjZzaHdTZ1hWcEVjK0s1NGFrYTZ3VmdkdnZtZnpRRVAyKzFVZGI2SS9rcHZYTVNLRmRMUXc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTIxNTU5CWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjIKUHJ3MXd6d243NlI3aHYrWEVuZmdCNjl1a0xOUUcvdUxvSGExS29kN3Frck9FdTdOM01kUVptd0tIQlhRbTZ0QnRMdWdCdlRtck5URFVBTml0Q2pzQWc9PQo=",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.2_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzBzUkdERlhjeGdOZ1Z2TUtYb3BmOVBTUnVlbWtUN1Z0b2NlNTdaWU1lWVRSNzg0RXhyeVhYUkJHMXZMd0NQaUtyb1VwRjNLRS82cVRVaERLSnVmdlFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTI0ODkzCWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjMKZmNrVERuWStlS3BOcmR3eklTVzllWmRxd1IwSUlJYjlncHR2NENZMmFqY2VaK0xPV2ZrVkN6WFRlUW1keG40Q2ZQb1BMM0gwSksyVEt6bjFYbWp0Q1E9PQo=",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.3_darwin-aarch64.app.tar.gz"
     }
   }
 }

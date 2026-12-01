@@ -1,11 +1,11 @@
 {
-  "version": "0.1.13",
-  "notes": "- **Readable Toggl entries**: \"TDL-2 \u00b7 <task title> \u00b7 <project>\" instead of a bare key; Claude's\n  own work says \"Claude (agente) \u00b7 \u2026\"; short fragments are merged or skipped; no more `ca:` tags.\n- The log keeps only the app's events (the network library no longer fills it).",
-  "pub_date": "2026-12-01T14:29:56Z",
+  "version": "0.1.14",
+  "notes": "- Inbox rules by Gmail label work every time: the inbox now records label names (it sometimes\n  stored Gmail's internal ids, so a \"SupportBee\" rule could miss).",
+  "pub_date": "2026-12-01T14:57:11Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9Mb3lGdWdOb3lWWTJ6RmFsWWpKUDN0bkJFd1pzd2RJU3prdG55Y2JYZFhZMG8ybkpWV0E3UDNRQ0YvcW9pMTFTSjZVNTh5MmRzWUhza0M5ek9KNkdIcVFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTM1MzkyCWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjEzCmFuY3ZVY0Y4bEdIYUJ6aE9LU3o0ZlFHQXVXclRDbmZROU9FNGFNT2hHcEdGcGVxblJrNUVyL05sRldUcHpoRERoUHY1c2pOT2swMktFQ2hXODU1UkFnPT0K",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.13_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzArdFUycDU3QUZlZFhKYkdiK0pjaWVUNjFJNzlKeE02cG56TXBSQVJRNmxDc0dFdDdBVFZVNjc4b1JsRzg0MTMyWE1FczFXWjBZRnlLSmdYYW0xRkFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTM3MDE3CWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjE0CmtBTGZGMmZvTTU2bGRiY2xHd0U5WE8zbEdkSDhqbG1IY0preGhxNzBqYWtlV09tVDNvZFMzTkNhYjdXOEtkMmVQZ21ObGN4VzVRbzNRWlVGajJlZ0NRPT0K",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.14_darwin-aarch64.app.tar.gz"
     }
   }
 }

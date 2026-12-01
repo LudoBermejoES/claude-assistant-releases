@@ -1,11 +1,11 @@
 {
-  "version": "0.1.5",
-  "notes": "- **Discard** in the mascot bubble and the Now card: a task is closed; a reminder, mail or meeting is\n  hidden for good. \"Dismiss for now\" is now **Not today**.\n- The assistant chat keeps Claude Code started, so the first message answers in seconds instead of\n  about 30.",
-  "pub_date": "2026-12-01T12:08:32Z",
+  "version": "0.1.6",
+  "notes": "- In the mascot's \"what now\" bubble, the title of a mail, Slack DM or issue is a link: click it to\n  open it.",
+  "pub_date": "2026-12-01T12:38:57Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9Mb3c2TkhOTGRNdEg0Yk0xRmRSMW5WZGdhVC9SR25ETWQrdlM3dENjMjNMeUhrYThJNVpKcEduUzZmREtPSGY0RmwyelhDV2dGMzJ6V2NyTWNmNnBlN0FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTI2OTA4CWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjUKdTZNOEFETzZaaE1hSk1JQkpIdUsrb1pFYkk5SFlrVVowTklBdXUrSml0bmZjbFZTQmZuT2pvRU8rYWRMaG1DZXRSSzNYd1hyK3puaVNsdzRZendzQWc9PQo=",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.5_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzQrL0o0d2N5SzdVdStSUE9PbEdNUlcvSHFVdDMxVzBiVUk3VUxQRGtrN0JqdHpXNDdlUjk3cUpNR3FrdkJLSTZMNXJ3YldvaFVzaXVzUWE2dSswYkFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTI4NzIzCWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjYKc0FrWm5lbFY1ZC9ET2RQck8ydXJIVk90bEo0QXJpajZqRWdWUWRhSXlGaUNqWm5DQXlBMzNhZjc0UnFNYVpGOWdpZ1A5UG1TOTFsTy8zeXBXQWRIRHc9PQo=",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.6_darwin-aarch64.app.tar.gz"
     }
   }
 }

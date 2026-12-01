@@ -1,11 +1,11 @@
 {
-  "version": "0.1.10",
-  "notes": "- **Check again** opens just that mail or DM and sees whether the last message is yours; if so, the\n  reminder goes away (until a newer message). About 15 seconds instead of minutes.",
-  "pub_date": "2026-12-01T13:56:12Z",
+  "version": "0.1.11",
+  "notes": "- **Check again** no longer waits ~40 s to list your connectors first.\n- The mascot's chat has **New conversation** to start clean (the old one stays in Claude Code's\n  history).",
+  "pub_date": "2026-12-01T14:07:29Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbysrV2R1K1MrZEZhb3Fkc2xSNnBNbTQ0ZEp4V0tibFNaQTJMMndTYS9HNys4NEFUaEdLeFUrSGdGeis1eW1pTFVBR3p1NXJpdzBiakdYakl2ZzdTV1F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTMzMzY5CWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjEwCnR0RVc0SjQ5Tk5WZCtQQm5RY2t3aG1tYXNOTjFLK3prV3AvbTR1WDBOaWo2MUdIbEduV2RmYnhncTBQTXF2LzBWdklsYkhjNzhvclhQeVNtV1RoVkJ3PT0K",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.10_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzBmV3Y2Sk5WQ3AwVHJ1Rnh5SDAzQ2hDZUU0QzBrQzVJdTgxTHNSTnROcVhkb0dzQzd5MUtKYnU1aEp6cmxNeG5FMmxra3BMSG1wZkNQL1BNeHo4TlFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTM0MDQ2CWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjExCmxiZUIzMWtrbDIrRldNQmFqS3lCOWxabTd2bEsyQjJEMjM0UlVUS1ZGVU9Dc2hldE8ybkN1SXhCNWpuV1dJQVdrUkFuNmpHNzNZSVY5UTlzcTJPYkJnPT0K",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.11_darwin-aarch64.app.tar.gz"
     }
   }
 }

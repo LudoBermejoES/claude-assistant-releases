@@ -1,11 +1,11 @@
 {
-  "version": "0.1.14",
-  "notes": "- Inbox rules by Gmail label work every time: the inbox now records label names (it sometimes\n  stored Gmail's internal ids, so a \"SupportBee\" rule could miss).",
-  "pub_date": "2026-12-01T14:57:11Z",
+  "version": "0.1.15",
+  "notes": "- Time & activity: Teimas / Personal / Don't track take effect at once (they used to wait for\n  Toggl for up to half a minute with no sign of life).",
+  "pub_date": "2026-12-01T15:02:59Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzArdFUycDU3QUZlZFhKYkdiK0pjaWVUNjFJNzlKeE02cG56TXBSQVJRNmxDc0dFdDdBVFZVNjc4b1JsRzg0MTMyWE1FczFXWjBZRnlLSmdYYW0xRkFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTM3MDE3CWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjE0CmtBTGZGMmZvTTU2bGRiY2xHd0U5WE8zbEdkSDhqbG1IY0preGhxNzBqYWtlV09tVDNvZFMzTkNhYjdXOEtkMmVQZ21ObGN4VzVRbzNRWlVGajJlZ0NRPT0K",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.14_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzRKZTF4WmtpT3pkODY0aUtpZ01XWHVpcE9jVGtlb2VXMThhUi9qYTF1c3lTMVlMcDdQTy9GV2drWFdwWW40ZFhyeGdDa0twZmtlajVVL2tlano3RFFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTM3Mzc2CWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjE1CjJGOS9VUkpkUGJWNk5CbzlwOVR4YnlMRWZ1V1MreXFMMUlncDMwRGt4eEFEd0MzQ2xYQjVBSnIzSWpFZzJwMGZZVVJuOXdJajdHZEpyM04vMzdTNkNBPT0K",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.15_darwin-aarch64.app.tar.gz"
     }
   }
 }

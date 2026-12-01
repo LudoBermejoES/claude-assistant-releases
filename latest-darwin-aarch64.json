@@ -1,0 +1,11 @@
+{
+  "version": "0.1.0",
+  "notes": "First release: the mascot and its characters, the dashboard (Today, goals and tasks, inbox, chat,\nagents, time and activity), Claude Code as the brain, scheduled jobs, time tracking to Toggl and\nJira, task sync with Jira, Orca, Google Chat through the browser extension, meetings and presence\nbetween your computers, and signed in-app updates.",
+  "pub_date": "2026-12-01T09:54:00Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzZNSnh1TjdFSDkvaWxGSHhWeDB5dERIQzNSalBiWDg2L1FRU0JZUGRjNnJ5UC9HT2N6T2l4S1hkVlJxbGdQcTRoVG1uWVRFZmh3L2RseVFuVCtUUndjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTE4ODMxCWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjAKakZCR1V0Q1JJQi9zS2VDM1QzWnVlekxjV1B0TURLem1DZHk5Z2prZDRiQzdQaUYxUGwrYU5wRnVpek9SUE1sRGJGaVlrRVNWU09obm9WSmZ5S3lSQVE9PQo=",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.0_darwin-aarch64.app.tar.gz"
+    }
+  }
+}

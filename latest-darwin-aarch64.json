@@ -1,11 +1,11 @@
 {
-  "version": "0.1.22",
-  "notes": "- Personal Gmail links, for real: the app builds them itself.",
-  "pub_date": "2026-12-01T17:04:06Z",
+  "version": "0.1.23",
+  "notes": "- Fixed: sometimes a click on the mascot did nothing (its chat had opened invisible).",
+  "pub_date": "2026-12-01T17:16:05Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzZsMFJ3Y2J5bUl0SzdmRmFiUGU1Q2s1YW1XTXNHU0NlSVluNVc1NHRJRXRXa2ROZ1dMNnpHMHZJdVJWNkRKYlpoUnhpN2p4MDhZSmZHRXN2OTNQM2drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQ0NjMzCWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjIyCkVaamRuT1I2cVZzbVpWaTh3bjhWV1Z0QnFWdHFsck1rSjV5TzNRMkRSL1NubVZlMlhuQnZlaGxQRVcrT2tGS1AvcjNwbmRkVHRsK3dEWlRyRXVHQUN3PT0K",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.22_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9Mb3ppWXFyODlsZnFkVEUyQWwzT0lBVkViSHhmZmh4dmp3MDFLNzB0WkZuOEhwanNRdTNwK1ZwaU5TK0xjL0hwL25nclRMSldmSUU4SFNyZVpFejd6YlFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQ1MzYyCWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjIzCjlzbnU3ekJBbW1kRW9RdWZHeEZNN0tuRjlUa0xSdzR6T1FVbDBoZGdQK2VpTWp0bkwrRW0vTytRU1VJL25XWExmMko5L1F0dnovckxMNWVjU2ZueUF3PT0K",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.23_darwin-aarch64.app.tar.gz"
     }
   }
 }

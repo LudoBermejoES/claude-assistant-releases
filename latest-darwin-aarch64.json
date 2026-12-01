@@ -1,11 +1,11 @@
 {
-  "version": "0.1.3",
-  "notes": "- When Claude needs your permission (for example to accept a calendar invitation), the assistant now\n  always asks you with Allow / Deny instead of letting Claude Code's automatic mode refuse it.\n- Time sent to Toggl uses readable app names (\"Orca\", not com.stablyai.orca).",
-  "pub_date": "2026-12-01T11:35:07Z",
+  "version": "0.1.4",
+  "notes": "- Gmail and Calendar pages of your Teimas account (the title shows @teimas.com) count as Teimas time\n  automatically.",
+  "pub_date": "2026-12-01T11:45:44Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzBzUkdERlhjeGdOZ1Z2TUtYb3BmOVBTUnVlbWtUN1Z0b2NlNTdaWU1lWVRSNzg0RXhyeVhYUkJHMXZMd0NQaUtyb1VwRjNLRS82cVRVaERLSnVmdlFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTI0ODkzCWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjMKZmNrVERuWStlS3BOcmR3eklTVzllWmRxd1IwSUlJYjlncHR2NENZMmFqY2VaK0xPV2ZrVkN6WFRlUW1keG40Q2ZQb1BMM0gwSksyVEt6bjFYbWp0Q1E9PQo=",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.3_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzVyWnl4aHRCMzcxSTA0TEdZenl3aHR0Vy90dW8rV0RKeG0wb1BLM2hYTm5JNVRRM0FrcVNESXNaUDlPd0NaQkdySjNma1NBMmtIOWFTMERHLzArZHdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTI1NTQxCWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjQKeHRTOHRBa3BuWVkrdjlVTG5vSnA2NjFOOFJxL3g3c281R2xaWS9QQ2JqY1hQL1FNS1ZvUHRkbTJtQ1pmUVJPcHlQNEZQQVpOcVl1cDBsaEFlOGlhQWc9PQo=",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.4_darwin-aarch64.app.tar.gz"
     }
   }
 }

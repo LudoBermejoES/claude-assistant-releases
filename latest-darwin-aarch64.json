@@ -1,11 +1,11 @@
 {
-  "version": "0.1.30",
-  "notes": "- A task already in progress offers Done instead of Start, in the mascot and the dashboard.\n- Starting a task from a suggestion takes it out of the suggestions for 2 hours.",
-  "pub_date": "2026-12-02T09:25:07Z",
+  "version": "0.1.31",
+  "notes": "- Every mail the inbox lists as waiting is confirmed on its own once, in the background: threads\n  where your reply is the last message no longer show as pending.\n- Proposals from scheduled jobs (like Tidy inbox) that run at night are shown with Apply when your\n  working time starts, instead of being lost, and stay up to 15 minutes.",
+  "pub_date": "2026-12-02T10:04:44Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzYyRVZGNjlHQ29qMFU4dnI0MUVvS1ozRkJnK1NWc3hyRjJ6bjJxaUFQc2llYTVZb1F2UDNrc0lCRmRKd0ZvUEVFZFQrcDZtb2VVMTNoRTlCSld5cXdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjAzNTA2CWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjMwCjZJUmVLMlJRQy9pRUR1RjZBTUJYS3pDZjJrNVRpbkxydkxpaGZndjhxMk9Ba0JJWVMveHRGV2ZXTzdlQ2RmQU1ZMFBOS09VcmJMR3V5SnBXUUdVa0NnPT0K",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.30_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzFEWVJKV0gzV2w3R2xuTFFBT0hmbCtJdmxlVUxZV3UrTEJQeDZYVzVzYklTTXY0bHpBY1Z6WFNheXh2QXhkd3JJdkk0bjhiSVRkeVdPUisxa2hSU0E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjA1ODgzCWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjMxCkRWQVVIeU1JN3RTSURRaFJneWNyK3pEcEpySnZJbXJLSFFCVVlXZ3JwWXFDd0xCR1U1Y3lhbG82Mm5DV2grSGt5UmxBSkppYytLa2RmMHBoQ3VPakNnPT0K",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.31_darwin-aarch64.app.tar.gz"
     }
   }
 }

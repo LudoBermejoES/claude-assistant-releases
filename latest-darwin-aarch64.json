@@ -1,11 +1,11 @@
 {
-  "version": "0.1.34",
-  "notes": "- Tidy inbox also tidies the personal Gmail account, using the labels that already exist there, and\n  says which account each proposed change is for.\n- The inbox finds each mail's last message with one search instead of opening every thread.\n- Personal Calendar and Drive are read through Google's own servers (calendar-personal and\n  drive-personal) when they are set up, with google-multi as the fallback.",
-  "pub_date": "2026-12-02T15:18:39Z",
+  "version": "0.1.35",
+  "notes": "- No \"clock in\" reminder once Sesame has closed your workday, and the mascot stays quiet after it.\n- Today's working hours come from Sesame's adjusted schedule (your first clock-in today plus the\n  day's duration), not from another day's entry.\n- Archived mail no longer turns into pending replies or tasks.\n- Putting a suggestion aside in the bubble (Discard, Not now, Later, Answered) shows the ones left\n  instead of closing it.",
+  "pub_date": "2026-12-02T15:43:25Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9Mbzg1WlI5V0VkM0l5QjVLWlFsV3hhclh2MDVOQ3BHajgxWUkwOExWYS9PeG0vSGNrajhoTzd2djdmQlg1SmlBU2dTWVdCc21JT0pSSE9GOC83dlZOSndvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjI0NzA5CWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjM0CjB4WGgwZVloVHFtVHhoNHpOdTBkRTRyNzBaK3lycW93dm1XNUdPSE5CaDFvbzhnWWxQWmVBT2NkNHVsNEZiQ1hqQW5JSmNWNDhvNGZYc0YrSWdSZ0RBPT0K",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.34_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9Mb3k4WUhuWFRncE9lTFNrd01FK2xsMFpndkdtMjQ1WUR4aHo3SjFxeUJhMG1xSnVzWElJUzgxMXhZdFRqallMYmJVd3h3anBjSy9hSzNKN2RNcjhrZVFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjI2MTg3CWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjM1Clh4SVpGQ2w5RVA0bm00eGltYzNFQ2V0bEhCdzljazVhNmJWRkduN2xnWjVwMkZiVXByeGNpYmM4cGFTN0sxN1RnZ2ZhMnFBZHNqWWlvYUYzTXhjMkFBPT0K",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.35_darwin-aarch64.app.tar.gz"
     }
   }
 }

@@ -1,11 +1,11 @@
 {
-  "version": "0.1.31",
-  "notes": "- Every mail the inbox lists as waiting is confirmed on its own once, in the background: threads\n  where your reply is the last message no longer show as pending.\n- Proposals from scheduled jobs (like Tidy inbox) that run at night are shown with Apply when your\n  working time starts, instead of being lost, and stay up to 15 minutes.",
-  "pub_date": "2026-12-02T10:04:44Z",
+  "version": "0.1.32",
+  "notes": "- The inbox reads each source in its own job, all at the same time: a refresh takes as long as the\n  slowest source instead of all of them in a row, each source shows up as soon as it is read, and\n  one failing source no longer fails the rest.",
+  "pub_date": "2026-12-02T14:30:40Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzFEWVJKV0gzV2w3R2xuTFFBT0hmbCtJdmxlVUxZV3UrTEJQeDZYVzVzYklTTXY0bHpBY1Z6WFNheXh2QXhkd3JJdkk0bjhiSVRkeVdPUisxa2hSU0E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjA1ODgzCWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjMxCkRWQVVIeU1JN3RTSURRaFJneWNyK3pEcEpySnZJbXJLSFFCVVlXZ3JwWXFDd0xCR1U1Y3lhbG82Mm5DV2grSGt5UmxBSkppYytLa2RmMHBoQ3VPakNnPT0K",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.31_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzJpOVplMUtyc3FzZEQ1VXhta3Nya1JKdjA3WEZobGs5NEQ3SXBtbUdpekxjZDVCeUhKa1ZlWUVLTjRneGNWbVM4cEVkNGx1aUVZU3JxVnQwZ3BNK1EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjIxODI4CWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjMyClJHWEljeHA3VytCK3ZZc256WnZPUDJtWGRXQVB6U0RqMHMxNWZTWFRZVnZuMFphdjVxalNjamMzdWk5MzFmT2haQjA1eTRxNnlTZnFmUXZMTE5SMEN3PT0K",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.32_darwin-aarch64.app.tar.gz"
     }
   }
 }

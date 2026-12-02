@@ -1,11 +1,11 @@
 {
-  "version": "0.1.36",
-  "notes": "- Tidy inbox can create a missing label in the personal Gmail account: a dry run proposes \"Would\n  create label \u2026 (personal)\" and the label is created when you apply it. Claude in the app can also\n  create one with the new `create_gmail_label` tool.",
-  "pub_date": "2026-12-02T16:04:07Z",
+  "version": "0.1.37",
+  "notes": "- Mail from the personal account always opens in the personal account: each Gmail part now marks\n  its items with its account instead of relying on Claude to.",
+  "pub_date": "2026-12-02T16:45:38Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbytCek5WSHY0VkJqeEFnL21BUUMyMXFDN3lGTjdsN0dVQVI4NzVLcjJxcWNjVE4xaUhDVUZlT0taQVo3UU4vWFhBWjdYeXVJaXNHYWlhV0xYbk5tN2drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjI3NDQyCWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjM2Cmc1L3p0Y3d5K2dwUDZTR0hnaWZiVjY0eWt4SjVHUWowVWNBWUlJVXplZmh3M3ZCYnRiOUZneGNYN3hxTU14ZnN3TWwxWkxpWTBTVXBMQW5DWHdRa0JRPT0K",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.36_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9Mb3lEcmcvK0kwbzhFNHF3RjFxMEVabkVxOHQ1UXZwQlo4RTZPYXRSNTNwUmljNnEvdDZrZytBQTcvMHJ5Q1o0TEZlcUkwa2o3RWh5aTN6WnVUb0h3TUFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjI5OTM0CWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjM3Cm5kMERySEVMWGg2RVBGVnFOUlBIZGYyeVVFU21Ha1d2K1UyWXAvcFJXS2t6bjlPcjFBOThyc0oyaXoweFVJWWd6QnZaMm52QTdBbUQ5a3lXVTJFeERBPT0K",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.37_darwin-aarch64.app.tar.gz"
     }
   }
 }

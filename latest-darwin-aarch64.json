@@ -1,11 +1,11 @@
 {
-  "version": "0.1.35",
-  "notes": "- No \"clock in\" reminder once Sesame has closed your workday, and the mascot stays quiet after it.\n- Today's working hours come from Sesame's adjusted schedule (your first clock-in today plus the\n  day's duration), not from another day's entry.\n- Archived mail no longer turns into pending replies or tasks.\n- Putting a suggestion aside in the bubble (Discard, Not now, Later, Answered) shows the ones left\n  instead of closing it.",
-  "pub_date": "2026-12-02T15:43:25Z",
+  "version": "0.1.36",
+  "notes": "- Tidy inbox can create a missing label in the personal Gmail account: a dry run proposes \"Would\n  create label \u2026 (personal)\" and the label is created when you apply it. Claude in the app can also\n  create one with the new `create_gmail_label` tool.",
+  "pub_date": "2026-12-02T16:04:07Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9Mb3k4WUhuWFRncE9lTFNrd01FK2xsMFpndkdtMjQ1WUR4aHo3SjFxeUJhMG1xSnVzWElJUzgxMXhZdFRqallMYmJVd3h3anBjSy9hSzNKN2RNcjhrZVFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjI2MTg3CWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjM1Clh4SVpGQ2w5RVA0bm00eGltYzNFQ2V0bEhCdzljazVhNmJWRkduN2xnWjVwMkZiVXByeGNpYmM4cGFTN0sxN1RnZ2ZhMnFBZHNqWWlvYUYzTXhjMkFBPT0K",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.35_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbytCek5WSHY0VkJqeEFnL21BUUMyMXFDN3lGTjdsN0dVQVI4NzVLcjJxcWNjVE4xaUhDVUZlT0taQVo3UU4vWFhBWjdYeXVJaXNHYWlhV0xYbk5tN2drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjI3NDQyCWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjM2Cmc1L3p0Y3d5K2dwUDZTR0hnaWZiVjY0eWt4SjVHUWowVWNBWUlJVXplZmh3M3ZCYnRiOUZneGNYN3hxTU14ZnN3TWwxWkxpWTBTVXBMQW5DWHdRa0JRPT0K",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.36_darwin-aarch64.app.tar.gz"
     }
   }
 }

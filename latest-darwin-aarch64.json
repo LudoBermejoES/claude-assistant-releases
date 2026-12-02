@@ -1,11 +1,11 @@
 {
-  "version": "0.1.25",
-  "notes": "- Fixed: after the Mac slept during a collection, \"Collecting\u2026\" could stay stuck for hours.",
-  "pub_date": "2026-12-02T06:33:03Z",
+  "version": "0.1.26",
+  "notes": "- New tasks get a brief: Claude searches mail, Drive, Slack, Jira and your other sources and writes\n  what the task is about, who is involved, links and next steps below the task's own text. Open it\n  under the task; \"Research\" in the task menu runs it again.\n- Mails about a comment in a Google document no longer ask for an answer when you already replied\n  to the comment in the document.",
+  "pub_date": "2026-12-02T06:47:30Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzVENjFzTVhuL0FhdlFuaEFGZzg4SFVOYnJTcXQrd1NQS2ZOS2pXMHQ4TDFQempCT0tkc1JMS2lGMDk4czJ1NEsreWo3RER2OGR5THNMTmdsZWgwc1FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTkzMTc1CWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjI1CnJEMVVjWjFrMkFBTHJZM2pBODhzUlNMb0dvdnVSdkh3MThDd1ZzTStWN1lmdzc5bFdON0QwUGZVeDBRRjZ4UTh6R1FLS290NjRGdlB0Z2VlUU1EbEFRPT0K",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.25_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzUzakZKRmlyeG5RZ2NkYUtmcEtmWE55M1FVaVA5TzVnc1VOTzVzWlpKYTNCb25vTjE0ZFNNT2pzN20zdTVwL1BhYVh3U3cxWThjeWxXUG5tcU9selE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTk0MDQ5CWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjI2CklPZDlvSHBHeC9YbFJqTmYwZGNoVm8xejgwUVFrWW1FQlBEM0g4a1RuSXJQQVhhZE1mblJ4MmFzUW5KbDNZWnVHaWw0T21yVzIyK1ZHNzlPSmRVWERBPT0K",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.26_darwin-aarch64.app.tar.gz"
     }
   }
 }

@@ -1,11 +1,11 @@
 {
-  "version": "0.1.37",
-  "notes": "- Mail from the personal account always opens in the personal account: each Gmail part now marks\n  its items with its account instead of relying on Claude to.",
-  "pub_date": "2026-12-02T16:45:38Z",
+  "version": "0.1.38",
+  "notes": "- Mail waiting for your answer is read from the inbox only, plus your sent mail to see what you already\n  answered. Searching all recent mail missed inbox threads when most of it was archived.",
+  "pub_date": "2026-12-02T21:33:43Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9Mb3lEcmcvK0kwbzhFNHF3RjFxMEVabkVxOHQ1UXZwQlo4RTZPYXRSNTNwUmljNnEvdDZrZytBQTcvMHJ5Q1o0TEZlcUkwa2o3RWh5aTN6WnVUb0h3TUFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjI5OTM0CWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjM3Cm5kMERySEVMWGg2RVBGVnFOUlBIZGYyeVVFU21Ha1d2K1UyWXAvcFJXS2t6bjlPcjFBOThyc0oyaXoweFVJWWd6QnZaMm52QTdBbUQ5a3lXVTJFeERBPT0K",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.37_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzZHQnROZnBVTmJFYXJzbDdvajcvSGI0aENRQVNUUTY0K2hkejdudi9FdW5VN3Q1ZEk4NWM1NWpXTjRZOUhxWEU4TEhiNTJpWXgyZTJ2R3YycnZ6QWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjQ3MjE1CWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjM4ClJFRVBtMTNYVDNoa0RxYllOQ2R4dHQ3NDRkdnJrdnQ2L2p3ZW5rclF6VjJTQTRjUDRJb2JtYU9ITXNRSUV3L2FmVFNLblhRR3Y0QWxJdnQwdlNXYkN3PT0K",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.38_darwin-aarch64.app.tar.gz"
     }
   }
 }

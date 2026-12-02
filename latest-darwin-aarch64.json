@@ -1,11 +1,11 @@
 {
-  "version": "0.1.26",
-  "notes": "- New tasks get a brief: Claude searches mail, Drive, Slack, Jira and your other sources and writes\n  what the task is about, who is involved, links and next steps below the task's own text. Open it\n  under the task; \"Research\" in the task menu runs it again.\n- Mails about a comment in a Google document no longer ask for an answer when you already replied\n  to the comment in the document.",
-  "pub_date": "2026-12-02T06:47:30Z",
+  "version": "0.1.27",
+  "notes": "- The mascot's suggestions have \u2039 \u203a to see the next and previous ones without discarding.\n- Fixed: a discarded suggestion came back when you clicked the mascot.\n- Task briefs show with formatting (headings, lists, links) in the dashboard, and use the Google\n  Chat messages the app has read.\n- Mails about a comment in a Google document are checked in the document once, in the background\n  (the mail read no longer opens documents, so it does not time out).",
+  "pub_date": "2026-12-02T08:29:11Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzUzakZKRmlyeG5RZ2NkYUtmcEtmWE55M1FVaVA5TzVnc1VOTzVzWlpKYTNCb25vTjE0ZFNNT2pzN20zdTVwL1BhYVh3U3cxWThjeWxXUG5tcU9selE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTk0MDQ5CWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjI2CklPZDlvSHBHeC9YbFJqTmYwZGNoVm8xejgwUVFrWW1FQlBEM0g4a1RuSXJQQVhhZE1mblJ4MmFzUW5KbDNZWnVHaWw0T21yVzIyK1ZHNzlPSmRVWERBPT0K",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.26_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzRNNHlodWhmdjFja2tabGVWeUt0dURvZ0VhT25sZmdRN3NhbjAwNC9maWo5YXdDWEhlSHlnbE5DZUo2bXlCK2lTS2hIT2hyYnpvdzR0OW54TjlTaXcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjAwMTQ5CWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjI3CnRRT0lsOUwzbmFhbG05QURHWHR2SUFDSFQ3WFJHRTZ1SXF2ZmoyRFZWUVhZRmVzU3pQeGJWTGxNT1IwclVFQ2NnTHQwU0k1MnVNaThzL0JGRC9oRkJBPT0K",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.27_darwin-aarch64.app.tar.gz"
     }
   }
 }

@@ -1,11 +1,11 @@
 {
-  "version": "0.1.29",
-  "notes": "- Claude can change an existing task (title, due date and time, priority, description, link)\n  instead of recreating it.\n- Fixed: a due date with a time (\"2026-12-06 15:00\") was saved as today.",
-  "pub_date": "2026-12-02T09:12:23Z",
+  "version": "0.1.30",
+  "notes": "- A task already in progress offers Done instead of Start, in the mascot and the dashboard.\n- Starting a task from a suggestion takes it out of the suggestions for 2 hours.",
+  "pub_date": "2026-12-02T09:25:07Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzJUM0FhRDcvZkQvdGdiVEQ2L01MWVd5L0VMenFXbC9YMSttYTFYYi9FNVNYYXJEenVFRDJpNUp6S1ZkUVRNTXpmcHVkYVJPSlB6c1J1cHFXRCtZVWdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjAyNzQyCWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjI5ClFlYXlSS3QzVCtjOUhNMDI3YTFObjBGM25HeERsVHQvRCt3bFBmVnFpeFdHTHg1ZkUwYTIvVFdxNXRnZytvSEp1bDFtd29HYUk1dGNSZnB4aHpCMERnPT0K",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.29_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzYyRVZGNjlHQ29qMFU4dnI0MUVvS1ozRkJnK1NWc3hyRjJ6bjJxaUFQc2llYTVZb1F2UDNrc0lCRmRKd0ZvUEVFZFQrcDZtb2VVMTNoRTlCSld5cXdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjAzNTA2CWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjMwCjZJUmVLMlJRQy9pRUR1RjZBTUJYS3pDZjJrNVRpbkxydkxpaGZndjhxMk9Ba0JJWVMveHRGV2ZXTzdlQ2RmQU1ZMFBOS09VcmJMR3V5SnBXUUdVa0NnPT0K",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.30_darwin-aarch64.app.tar.gz"
     }
   }
 }

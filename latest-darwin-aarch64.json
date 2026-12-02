@@ -1,11 +1,11 @@
 {
-  "version": "0.1.32",
-  "notes": "- The inbox reads each source in its own job, all at the same time: a refresh takes as long as the\n  slowest source instead of all of them in a row, each source shows up as soon as it is read, and\n  one failing source no longer fails the rest.",
-  "pub_date": "2026-12-02T14:30:40Z",
+  "version": "0.1.33",
+  "notes": "- Gmail is read in four jobs at the same time (incoming and sent mail, for each account) instead of\n  one that went through everything in a row.\n- Links to mails open in the right account: Teimas mails in the Teimas account and personal ones in\n  the personal account, from the inbox and from tasks, instead of whichever account Gmail opens first.",
+  "pub_date": "2026-12-02T14:49:15Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzJpOVplMUtyc3FzZEQ1VXhta3Nya1JKdjA3WEZobGs5NEQ3SXBtbUdpekxjZDVCeUhKa1ZlWUVLTjRneGNWbVM4cEVkNGx1aUVZU3JxVnQwZ3BNK1EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjIxODI4CWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjMyClJHWEljeHA3VytCK3ZZc256WnZPUDJtWGRXQVB6U0RqMHMxNWZTWFRZVnZuMFphdjVxalNjamMzdWk5MzFmT2haQjA1eTRxNnlTZnFmUXZMTE5SMEN3PT0K",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.32_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9Mb3dGNGMrd3JJUWs5VTJBR1VKY052VmMvS2s4NHFxdHNac0c0eUg3YkJxUThLbzlNVXdwM3NQakc3cEhXYSs3L3hGM0JWZkFHQzkwSFhRNHJWd2VjSFEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjIyOTQ5CWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjMzCmU1Q1JPYnZMVDRRSjlrKzN3RVFtNmJCb3BjMEl5bTkra1U5QzhhVElkdk5qWHMrbFRSZFk0NWhCWFRCSkZETDVZUmcwcmVaR1RaWSsybFBGa3RrVUN3PT0K",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.33_darwin-aarch64.app.tar.gz"
     }
   }
 }

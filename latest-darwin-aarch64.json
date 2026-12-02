@@ -1,11 +1,11 @@
 {
-  "version": "0.1.28",
-  "notes": "- Tasks created in Jira or Todoist carry their description (your text and Claude's brief); a new\n  task waits up to 15 minutes for its brief before it is created there.\n- A task you change in the app (done, started, new) syncs with Jira a minute later instead of at\n  the next half-hour run.",
-  "pub_date": "2026-12-02T08:59:05Z",
+  "version": "0.1.29",
+  "notes": "- Claude can change an existing task (title, due date and time, priority, description, link)\n  instead of recreating it.\n- Fixed: a due date with a time (\"2026-12-06 15:00\") was saved as today.",
+  "pub_date": "2026-12-02T09:12:23Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzVxc05IVzZnc2xUWVBCcnhwZVJrN2ZEbjRtQStFTkF0a1NHR1gweDNid0Y3cDFBZ05VWjRYa2pNd3FQNHhJTkNnRTBKVVgvRU12MXdlQTF0N2QwRXdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjAxOTQzCWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjI4Cis5QmtRT0RQWHphRVlRMzR5K2pPYWlYTHkvUjc1TU9qMUpicHZTQXRWR0dJOWJuS3RnNUNETjR0K2lkaEpiek9yWVVkQ2NvbDVGSFhBNlFhWE5WMkFnPT0K",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.28_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzJUM0FhRDcvZkQvdGdiVEQ2L01MWVd5L0VMenFXbC9YMSttYTFYYi9FNVNYYXJEenVFRDJpNUp6S1ZkUVRNTXpmcHVkYVJPSlB6c1J1cHFXRCtZVWdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjAyNzQyCWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjI5ClFlYXlSS3QzVCtjOUhNMDI3YTFObjBGM25HeERsVHQvRCt3bFBmVnFpeFdHTHg1ZkUwYTIvVFdxNXRnZytvSEp1bDFtd29HYUk1dGNSZnB4aHpCMERnPT0K",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.29_darwin-aarch64.app.tar.gz"
     }
   }
 }

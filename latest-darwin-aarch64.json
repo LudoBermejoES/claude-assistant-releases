@@ -1,11 +1,11 @@
 {
-  "version": "0.1.38",
-  "notes": "- Mail waiting for your answer is read from the inbox only, plus your sent mail to see what you already\n  answered. Searching all recent mail missed inbox threads when most of it was archived.",
-  "pub_date": "2026-12-02T21:33:43Z",
+  "version": "0.1.39",
+  "notes": "- When Claude asks for two permissions at once, the second waits behind the first instead of\n  replacing it, so no request is left unanswered and denied after five minutes.",
+  "pub_date": "2026-12-02T21:56:05Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzZHQnROZnBVTmJFYXJzbDdvajcvSGI0aENRQVNUUTY0K2hkejdudi9FdW5VN3Q1ZEk4NWM1NWpXTjRZOUhxWEU4TEhiNTJpWXgyZTJ2R3YycnZ6QWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjQ3MjE1CWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjM4ClJFRVBtMTNYVDNoa0RxYllOQ2R4dHQ3NDRkdnJrdnQ2L2p3ZW5rclF6VjJTQTRjUDRJb2JtYU9ITXNRSUV3L2FmVFNLblhRR3Y0QWxJdnQwdlNXYkN3PT0K",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.38_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzlNL3RSelJ5NFc3czJ2UHlSRTZRakE4WGNRUTdtUmZ1UTBwQXh2VHdWM1c1Q2F4MEVlN2gxOHVYaHdyOFd3QWVqNDZoMGZ4SS9BMWVxcWIvVVNxalFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjQ4NTYzCWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjM5ClBXR2U5SVMyVzR2MllxcjA3RDJJQ2s2VGhiWFZ3UWltdWdhWXFmc0toaUZwRzBXZ0M2YzA0NlNpbndUKy9TbUZtYjhETFB6YXpXVGM1dmVIVGd0TUFnPT0K",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.39_darwin-aarch64.app.tar.gz"
     }
   }
 }

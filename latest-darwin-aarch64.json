@@ -1,11 +1,11 @@
 {
-  "version": "0.1.24",
-  "notes": "- Signed with a stable identity on macOS: permissions such as Accessibility (window titles) now\n  survive updates. Grant it once more after installing this version.",
-  "pub_date": "2026-12-01T17:34:25Z",
+  "version": "0.1.25",
+  "notes": "- Fixed: after the Mac slept during a collection, \"Collecting\u2026\" could stay stuck for hours.",
+  "pub_date": "2026-12-02T06:33:03Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzBzbVFUb3VEUnFZQXNsaU95VWdsTzVmZlMzK0QrNjR4c0VEMXNWMU1sc2F5Y3RtNm5mc1VGMGNnL3h2cmVjR2xzcnpZZk5KRU40RFJhSURSS2dBY0FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQ2NDYyCWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjI0CmpBRHRkNDNLSEgvMFF1cEE1OW9SSWZGWjN5bHhrT1ZsRUxGZWFubGhhdW1zZm4yUjVja3RlS2JaVVNScThnZG8yMk1UdUpXZ01nZGJoeFBXRjErU0JnPT0K",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.24_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzVENjFzTVhuL0FhdlFuaEFGZzg4SFVOYnJTcXQrd1NQS2ZOS2pXMHQ4TDFQempCT0tkc1JMS2lGMDk4czJ1NEsreWo3RER2OGR5THNMTmdsZWgwc1FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTkzMTc1CWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjI1CnJEMVVjWjFrMkFBTHJZM2pBODhzUlNMb0dvdnVSdkh3MThDd1ZzTStWN1lmdzc5bFdON0QwUGZVeDBRRjZ4UTh6R1FLS290NjRGdlB0Z2VlUU1EbEFRPT0K",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.25_darwin-aarch64.app.tar.gz"
     }
   }
 }

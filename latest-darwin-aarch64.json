@@ -1,11 +1,11 @@
 {
-  "version": "0.1.53",
-  "notes": "- Escape closes the dashboard and task windows (a task with unsaved changes still asks first; an open dialog or menu closes first).",
-  "pub_date": "2026-12-03T16:44:04Z",
+  "version": "0.1.54",
+  "notes": "- Mascot: Escape closes the bubble that is showing (like its close button), from any app. While a bubble is visible, Escape goes to it instead of the app in front.",
+  "pub_date": "2026-12-03T16:53:24Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzNjb0hnWGZQUFlTdCttQUZHWmVxTVdvRUZNSEtPbFlqUmRMbS9EeE9xN2M0ZmdEbjMwdGp2WXBjTkdIOUNsczBISkRuZDlKT00xaEg1UDNZRFpUbEFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzE2MjM5CWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNTMKblhwc3ZrbGZycUVleFlYaEJZRWJ4d1Q3TXN1SjE5bjhBa3ZocHp6eEtEeURKaDhOUW1xVUFnL0x4Y2VOZ1dDbjA1Z2VjRXJtSXJYbm9RQjdnVmEwQ0E9PQo=",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.53_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzluTDk2VGIyQlZzSGRsR2dpYmVoOVRPeGpLcmdkdHBHK3hZcVpPd3ljaVdyNURhUkRac3Nxd3hPaVhhdHE3Yzl5L2wrY05LWnlYZVhpNmk2REdVK1FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzE2Nzk5CWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNTQKcytyRnlCc0VMTklzSTc2dUVBaW9NeU5QQkt2anQwQW1Lc2FwZFQ2RzMxTE8zY0N6V2tPeDYyN01salVNeEs5L1VFeVhrU0xSWUN4S2lVL0dpcVV0REE9PQo=",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.54_darwin-aarch64.app.tar.gz"
     }
   }
 }

@@ -1,11 +1,11 @@
 {
-  "version": "0.1.44",
-  "notes": "- The mascot no longer jumps or flickers when a bubble or the chat opens: the character has its own\n  window that never resizes, and the bubble opens in another beside it. The empty area next to the\n  mascot no longer blocks clicks, and dragging it is lighter.\n- The dashboard and task windows open where you left them (position, size, maximized), also after a\n  restart; with nothing saved they open on the monitor the mascot is on.",
-  "pub_date": "2026-12-03T09:04:04Z",
+  "version": "0.1.46",
+  "notes": "- Everything is called Pancracio now: the `pancracio` command, the `pancracio` MCP server (tools\n  `mcp__pancracio__\u2026`), the browser host `com.ludobermejo.pancracio` and the `~/.pancracio` folder.\n  `scripts/install/migrate-to-pancracio.sh` moves an existing install across.\n- Claude's background jobs wait up to 60 s for each MCP server to start, so a slow start under load\n  no longer leaves a source (such as the personal calendar) unread for 15 minutes.",
+  "pub_date": "2026-12-03T10:12:27Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzhTM2krcG9kS0lXNUVyMllQM0VZa05GVzZzd1kzZXcvVWVQWGFlZWE5NHNUSlMxeGpINFFyTzlscDNtZWE3eTVzLzA1K1l5b2pBYVNyYjhJclpSVlFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjg4NjM0CWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjQ0CmtCVHhHUHEwZTIva29hK3RnU2UzM3Y0S0gxSTdMZU1keEh0aDR4Q1NOb3RkSmxOdnhQQWJSRmxRb29nVVUrZUdDdHprWjZpbHBWWHdiMVRrY0cvT0FnPT0K",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.44_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzdNU1N5SHhybytpNkF5VU1sU0o0U1cvZDVsUVhxVDJOT1BUZWUwQzFGL0VVUXFTaXNhNW1UbHVrSzdqbjBtTklxanVpaXFKWFF1RDA4cFpYTU9HNXdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjkwNzk4CWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNDYKVmhrczQ5NGlVRDFRNFI0RW83YkR2TDRCUWZKN3QwQm1iL0NxcVRTdW0rZU1IcWVUdE5CL3VpUlQ3Vjl4RVZ6OXFxY0F1dEFUT1A2ajFuLzFJbHR3QUE9PQo=",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.46_darwin-aarch64.app.tar.gz"
     }
   }
 }

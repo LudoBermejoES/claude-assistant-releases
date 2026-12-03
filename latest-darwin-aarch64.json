@@ -1,11 +1,11 @@
 {
-  "version": "0.1.48",
-  "notes": "- Connect services directly in Settings \u2192 Connections: personal Google (Gmail, Calendar, Drive\n  through the browser), Jira (site, email and API token), Toggl, Todoist and GitHub (tokens). A\n  connected source is read by the app itself; Claude only judges which mails need you, with no\n  tools, and Tidy inbox applies its labels and archiving itself. Anything not connected keeps\n  reading through Claude as before. The Toggl token moves into the Keychain.\n- Security: Tidy inbox only applies your own Gmail labels, a forged From address is no longer\n  treated as yours, ids are checked before they go into service URLs, Connections commands work\n  only in the dashboard window, and credentials of accounts removed on another computer are\n  deleted at startup.",
-  "pub_date": "2026-12-03T12:59:18Z",
+  "version": "0.1.49",
+  "notes": "- Connections: choose per account how it is read \u2014 Automatic (direct when connected, otherwise\n  through Claude), Direct, or Claude. Reading through Claude's connectors stays a first-class\n  option; a Direct choice that stops working is reported instead of silently switching.\n- Slack can be connected (an internal Slack app, with your workspace admin's approval if needed):\n  mentions and DMs are read by the app, Claude only judges which need a reply.\n- When every other source is direct, Claude runs only for Sesame, and `claude mcp list` is skipped\n  when nothing reads through Claude. Gmail labels and links use the Google connection when direct\n  and the google-multi account otherwise.",
+  "pub_date": "2026-12-03T13:29:50Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzkzRHJQUUNwMXppWkRhenE3ODJNcFMvbnBMSm1iU3hOSE5GUFBPODlCQVhnZmt5OExJZnhOZm1JVUtrdkVHbGluYTE2NDlDYVI2WUZLekhvSTdxVVFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzAyNzUwCWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNDgKMzVzMUptaTdSVy9HUmpDTWhEWlU4TzBJb0c1TjRrRWdXaExRaDAybHk1Y094R1g2WkFJa3JRMUJvRFk0NGVkTmV5UElSSmh2N1VOeFZwZXdyVWdzQ3c9PQo=",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.48_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzlxS1ZvQndCNmVaMXJpZHpMSFVmWXZRbm1COWFiVE9kaWQ3d3E3STBiM0JzODdwWThaWGs2MGN2SEZmd0lMRlhoaFdIL2Q1YVRrVVhhVXFwSzVKS2c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzA0NTg1CWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNDkKRkh4QlZzUmJHNDJoaHBvRzA5Q3JkcUZ3NmQ0Ukt6WVRMZFpOaEkvaHNxb1R1Zy9vWGNpMzZOdUh1d0RyOEFnMDMremgvd29CbXpOT2lYdG95VmU0RFE9PQo=",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.49_darwin-aarch64.app.tar.gz"
     }
   }
 }

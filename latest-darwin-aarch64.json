@@ -1,11 +1,11 @@
 {
-  "version": "0.1.42",
-  "notes": "- Questions and permission requests from Claude stay on the mascot until you answer them (or they\n  expire), instead of disappearing after two minutes, and a new message no longer covers them.",
-  "pub_date": "2026-12-03T05:56:54Z",
+  "version": "0.1.43",
+  "notes": "- Tasks open in their own window (click the title or \"Open\" in the card menu): edit the title,\n  description, priority, due date and labels by hand, or copy the whole task as Markdown.",
+  "pub_date": "2026-12-03T06:29:07Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9Mby92aFRqUktlc25vK2p0YVN1d1hvU3d3ZE8wd3NLTFNvMWdkOFF2alFoOVo1UGRiRU41K1lqWEZTZ2tMTHR0N1ovTnlSUklyUXdFNC9PYnc2NmNBd3dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjc3NDExCWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjQyCnZ0UUtYdU92Z3QzYkhiM1dQTXpuL1NXYXNsd2FOdUVadWlnQTdpWVJrM1EyTGFPb1VyVmM3cDI5UWtuaEU4VlRua25KVHhjaGxlL2NSNWYrVU1NTkJ3PT0K",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.42_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9Mb3hUVGZDSTYrSDBHSWh1UVJ1bWJlVTcwTmRRK1EvM2U1ZHNib2QzN2NaSTNCd25yclI0SVdRdnlZRlEzV0JmbUxCQlVWckpNVE1MeFJTK1pDTEswWmdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjc5MzQxCWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjQzCkNOMms1VnhoZEwrZFEyZEphVHlnMjZIOXVialAvVEdZVmVyQjlWeGFBQSt1bjEzaGt0eXFsVm9zNDRSbWZ0RkxrelNWU1N4NjYzVWw3QjN5UDhzeUNRPT0K",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.43_darwin-aarch64.app.tar.gz"
     }
   }
 }

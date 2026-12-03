@@ -1,11 +1,11 @@
 {
-  "version": "0.1.46",
-  "notes": "- Everything is called Pancracio now: the `pancracio` command, the `pancracio` MCP server (tools\n  `mcp__pancracio__\u2026`), the browser host `com.ludobermejo.pancracio` and the `~/.pancracio` folder.\n  `scripts/install/migrate-to-pancracio.sh` moves an existing install across.\n- Claude's background jobs wait up to 60 s for each MCP server to start, so a slow start under load\n  no longer leaves a source (such as the personal calendar) unread for 15 minutes.",
-  "pub_date": "2026-12-03T10:12:27Z",
+  "version": "0.1.47",
+  "notes": "- New Settings \u2192 Connections: one row per service (Google, Jira, Slack, GitHub, Toggl, Todoist,\n  Sesame) with its state and how each source is read. Service credentials will live only in the\n  macOS Keychain; until each direct reader ships, every source keeps reading through Claude.",
+  "pub_date": "2026-12-03T11:27:15Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzdNU1N5SHhybytpNkF5VU1sU0o0U1cvZDVsUVhxVDJOT1BUZWUwQzFGL0VVUXFTaXNhNW1UbHVrSzdqbjBtTklxanVpaXFKWFF1RDA4cFpYTU9HNXdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjkwNzk4CWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNDYKVmhrczQ5NGlVRDFRNFI0RW83YkR2TDRCUWZKN3QwQm1iL0NxcVRTdW0rZU1IcWVUdE5CL3VpUlQ3Vjl4RVZ6OXFxY0F1dEFUT1A2ajFuLzFJbHR3QUE9PQo=",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.46_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzVLZGNyL0VzVjZPdGdVbnhCSnptM01HajVVZ2w1TmRvbnBIaVY2dzFKbmxyZXROOUlOdFd6QjFXUERqNk96UkRjWWlJN0ZSdEovUDM4QllIY3RyYUE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjk3MjI0CWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNDcKdGx0RkpSN2QycVJOU1lXajQ3alBuckNoRFpkN2hWblMwQjNEY2dDcE5lZXkvL01xRlphR1J2SmIySVo1WVlScmhPRlN6UUtydlhCR0dQQ3Z6NzlpRHc9PQo=",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.47_darwin-aarch64.app.tar.gz"
     }
   }
 }

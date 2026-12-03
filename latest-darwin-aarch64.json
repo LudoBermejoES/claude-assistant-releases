@@ -1,11 +1,11 @@
 {
-  "version": "0.1.40",
-  "notes": "- The dashboard is a normal window: while it is open the app has a Dock icon, and the window can be\n  minimized, resized and put in full screen. The content now uses up to 1600 px of width.\n- Goals: tasks show as a Kanban board (To do, In progress, Done) with a goal filter; move a card by\n  dragging it or from its menu. Done keeps the last 7 days.\n- Settings: new \"Don't ask for permission\" option (off by default) lets Claude act without a\n  confirmation bubble; each request it allows is still recorded in the activity log.\n- Task sync: new Jira issues in your project show up as tasks, and priority changes sync both ways.",
-  "pub_date": "2026-12-03T05:27:55Z",
+  "version": "0.1.41",
+  "notes": "- Goals and tasks shows \"loading\" instead of \"no goals yet\" while the board loads, and long\n  links (such as a Gmail reference) wrap inside their card.",
+  "pub_date": "2026-12-03T05:30:43Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9Mby8xQnRpZGRaZG5mZTlxWlc0QlNNRDNRQ0N3dFZJeXpKY3AvZUtDL0RnZE0yVnE4c0pWTDR6QjBWNXJmNHB6Zi9NMnNIQ3orb0VMUEVOekFHL2NqQWdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjc1NjY0CWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjQwCnluRFRVdi9lRCtBQTVEZzlvQkJmTXZUeHZ1dHNUM21iNkg0VWs2QU9mMm9yOVJvZmVDc054aGxra2FKYlZsb2dJZklaTVZ0UEIyR2dxVk45b3JsakNBPT0K",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.40_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzNxTHNyRE0xbHFtNXpEUGpmcjMreW9UYVJucmZacFE5WGFiSllSNDdhQUdKOExBY2RNYmtvYnlTMnBQWEk5VjRrR3Y4djgyRTMvRHRFNlZNOUJROWdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjc1ODQyCWZpbGU6Q2xhdWRlIEFzc2lzdGFudC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjQxCkVlWkQ4ZlVrdzE1LzdCR0pyRlltRFJHTTRJZDNNaTBRRlcwdXlwZmtoblN4YVUzUHUvMm5HcWxLc3Z2aGoxYzJYSUpHMlpocEZDQXFUTFoxMXRFcEFnPT0K",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.41_darwin-aarch64.app.tar.gz"
     }
   }
 }

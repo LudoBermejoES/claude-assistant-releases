@@ -1,11 +1,11 @@
 {
-  "version": "0.1.49",
-  "notes": "- Connections: choose per account how it is read \u2014 Automatic (direct when connected, otherwise\n  through Claude), Direct, or Claude. Reading through Claude's connectors stays a first-class\n  option; a Direct choice that stops working is reported instead of silently switching.\n- Slack can be connected (an internal Slack app, with your workspace admin's approval if needed):\n  mentions and DMs are read by the app, Claude only judges which need a reply.\n- When every other source is direct, Claude runs only for Sesame, and `claude mcp list` is skipped\n  when nothing reads through Claude. Gmail labels and links use the Google connection when direct\n  and the google-multi account otherwise.",
-  "pub_date": "2026-12-03T13:29:50Z",
+  "version": "0.1.50",
+  "notes": "- Inbox: items you are waiting on a reply for get \"I'm no longer waiting for a reply\" in their menu;\n  they stay hidden until someone writes in the thread again. Ignore a sender or a Gmail label from\n  an item's menu, and manage those rules in Settings \u2192 Data & sync.\n- Meetings: Today shows when you are in a meeting, the mascot stays quiet (questions and permissions\n  still show), offers a task review at dailies and asks \"Anything new?\" when a meeting ends.\n- Slack: DMs page past 40 conversations and a later message of yours in the channel answers a\n  mention. Tidy inbox honours \"Read through\" per account; a rejected pasted GitHub token turns its\n  row Failing.\n- Experimental, macOS: \"Native character\" (Settings \u2192 Appearance) draws the mascot with Core\n  Animation instead of a web view. Off by default.\n- Docs: connections routing table, setup per service, troubleshooting and architecture.",
+  "pub_date": "2026-12-03T14:24:41Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzlxS1ZvQndCNmVaMXJpZHpMSFVmWXZRbm1COWFiVE9kaWQ3d3E3STBiM0JzODdwWThaWGs2MGN2SEZmd0lMRlhoaFdIL2Q1YVRrVVhhVXFwSzVKS2c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzA0NTg1CWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNDkKRkh4QlZzUmJHNDJoaHBvRzA5Q3JkcUZ3NmQ0Ukt6WVRMZFpOaEkvaHNxb1R1Zy9vWGNpMzZOdUh1d0RyOEFnMDMremgvd29CbXpOT2lYdG95VmU0RFE9PQo=",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.49_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9Mb3dtaW9GRENubXV5dEhqOElad1k5YTR1M1MzN0pkTUU5RGxCbjA4NHhmdGlYUXlja1pOdUZFSU9WejdEQVNaZ2ZDaGhVZjlrUjF5bFRGT01SZFBZRWdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzA3ODc0CWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNTAKSkh1YkRJbWUyVUxERURhN2dwQVZRcXFyTDc0NWptQWtOUUVQdkh3NFI5b0JQL3NzKy9oRVFrZUpGK2RJWjREOWMwdmJzQy9PRUhCVE9NSU45UWNMQ2c9PQo=",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.50_darwin-aarch64.app.tar.gz"
     }
   }
 }

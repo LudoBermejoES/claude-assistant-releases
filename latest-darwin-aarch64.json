@@ -1,11 +1,11 @@
 {
-  "version": "0.1.47",
-  "notes": "- New Settings \u2192 Connections: one row per service (Google, Jira, Slack, GitHub, Toggl, Todoist,\n  Sesame) with its state and how each source is read. Service credentials will live only in the\n  macOS Keychain; until each direct reader ships, every source keeps reading through Claude.",
-  "pub_date": "2026-12-03T11:27:15Z",
+  "version": "0.1.48",
+  "notes": "- Connect services directly in Settings \u2192 Connections: personal Google (Gmail, Calendar, Drive\n  through the browser), Jira (site, email and API token), Toggl, Todoist and GitHub (tokens). A\n  connected source is read by the app itself; Claude only judges which mails need you, with no\n  tools, and Tidy inbox applies its labels and archiving itself. Anything not connected keeps\n  reading through Claude as before. The Toggl token moves into the Keychain.\n- Security: Tidy inbox only applies your own Gmail labels, a forged From address is no longer\n  treated as yours, ids are checked before they go into service URLs, Connections commands work\n  only in the dashboard window, and credentials of accounts removed on another computer are\n  deleted at startup.",
+  "pub_date": "2026-12-03T12:59:18Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzVLZGNyL0VzVjZPdGdVbnhCSnptM01HajVVZ2w1TmRvbnBIaVY2dzFKbmxyZXROOUlOdFd6QjFXUERqNk96UkRjWWlJN0ZSdEovUDM4QllIY3RyYUE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjk3MjI0CWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNDcKdGx0RkpSN2QycVJOU1lXajQ3alBuckNoRFpkN2hWblMwQjNEY2dDcE5lZXkvL01xRlphR1J2SmIySVo1WVlScmhPRlN6UUtydlhCR0dQQ3Z6NzlpRHc9PQo=",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.47_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzkzRHJQUUNwMXppWkRhenE3ODJNcFMvbnBMSm1iU3hOSE5GUFBPODlCQVhnZmt5OExJZnhOZm1JVUtrdkVHbGluYTE2NDlDYVI2WUZLekhvSTdxVVFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzAyNzUwCWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNDgKMzVzMUptaTdSVy9HUmpDTWhEWlU4TzBJb0c1TjRrRWdXaExRaDAybHk1Y094R1g2WkFJa3JRMUJvRFk0NGVkTmV5UElSSmh2N1VOeFZwZXdyVWdzQ3c9PQo=",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.48_darwin-aarch64.app.tar.gz"
     }
   }
 }

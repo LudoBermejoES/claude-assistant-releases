@@ -1,11 +1,11 @@
 {
-  "version": "0.1.52",
-  "notes": "- Chat: the resize grip is now always in the bottom-right corner; drag right or down to make the chat bigger.",
-  "pub_date": "2026-12-03T16:32:59Z",
+  "version": "0.1.53",
+  "notes": "- Escape closes the dashboard and task windows (a task with unsaved changes still asks first; an open dialog or menu closes first).",
+  "pub_date": "2026-12-03T16:44:04Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzQrV1BKNHFnem5HR1VNUzNocGl3NjZJaWRnNXltNVZER2tIcENWYllXN0pzYlhhSE9wUXBOcmFnMFB3MG45eWR6UGNHbkNQV3lnMVBVUGlRd1FZNGdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzE1NTY5CWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNTIKSnh3ZENkeVhqcTUzNVNjVGJJUXd2bFg5WXNFcmdyTG1TUGNGbzVlVmtFcDJvK1hkSkllL1RnVXJCSTdhQ2s4RUpPRHE2c1craE1aVEtHMkU5TnZJQUE9PQo=",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.52_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzNjb0hnWGZQUFlTdCttQUZHWmVxTVdvRUZNSEtPbFlqUmRMbS9EeE9xN2M0ZmdEbjMwdGp2WXBjTkdIOUNsczBISkRuZDlKT00xaEg1UDNZRFpUbEFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzE2MjM5CWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNTMKblhwc3ZrbGZycUVleFlYaEJZRWJ4d1Q3TXN1SjE5bjhBa3ZocHp6eEtEeURKaDhOUW1xVUFnL0x4Y2VOZ1dDbjA1Z2VjRXJtSXJYbm9RQjdnVmEwQ0E9PQo=",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.53_darwin-aarch64.app.tar.gz"
     }
   }
 }

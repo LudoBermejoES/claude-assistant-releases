@@ -1,11 +1,11 @@
 {
-  "version": "0.1.51",
-  "notes": "- Chat: resize the mascot's chat panel by dragging its corner grip (or with the arrow keys on the\n  grip). Double-click, Home or \"Reset size\" goes back to the automatic size; your size is\n  remembered on each computer and never goes off screen.",
-  "pub_date": "2026-12-03T14:39:35Z",
+  "version": "0.1.52",
+  "notes": "- Chat: the resize grip is now always in the bottom-right corner; drag right or down to make the chat bigger.",
+  "pub_date": "2026-12-03T16:32:59Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzJGQTRNSUNncmpBcFhHdG9QMEo1OVNibVljTmpmZmlmam9SQmp4Z0tZZkl5REpSNWUrOEloWm90dFdiL2Nwb3BIZ29ZZkkzamVqaTBRU2xXWjdVVVE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzA4NzcwCWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNTEKOGhyNlFtQ0xFU2JRd3lYaVpGNk5yUEdKYWk4VFpvQ2UvTU5DczZ3WkZ1bkVBS0QrSTRGeXpIQ092eDBKY2Q0ZnN3bGxBZit1ZDlhaTdqT0NqenRVQXc9PQo=",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.51_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzQrV1BKNHFnem5HR1VNUzNocGl3NjZJaWRnNXltNVZER2tIcENWYllXN0pzYlhhSE9wUXBOcmFnMFB3MG45eWR6UGNHbkNQV3lnMVBVUGlRd1FZNGdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzE1NTY5CWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNTIKSnh3ZENkeVhqcTUzNVNjVGJJUXd2bFg5WXNFcmdyTG1TUGNGbzVlVmtFcDJvK1hkSkllL1RnVXJCSTdhQ2s4RUpPRHE2c1craE1aVEtHMkU5TnZJQUE9PQo=",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.52_darwin-aarch64.app.tar.gz"
     }
   }
 }

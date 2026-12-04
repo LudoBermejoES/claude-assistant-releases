@@ -1,11 +1,11 @@
 {
-  "version": "0.1.61",
-  "notes": "- SupportBee tickets in the Inbox, read directly: tickets assigned to you that wait for your reply, and unassigned tickets of your teams. A ticket and its SupportBee notification mail show as one row. SupportBee is checked cheaply for changes like the other sources. Disconnect deletes the cached tickets.\n- Google Chat (Teimas account): Settings \u2192 Connections \u2192 Google can now ask for read-only Chat access. Reconnect, accept in the browser and press Test: it says how many Chat spaces Pancracio can see, or that your administrator blocks it. Nothing is read into the Inbox yet.",
-  "pub_date": "2026-12-04T21:03:01Z",
+  "version": "0.1.62",
+  "notes": "- Google Chat in the Inbox, read directly (Teimas account, after you added Chat access): direct messages and group chats waiting for your reply, and mentions in spaces. \"Leer Chat a trav\u00e9s de\": Autom\u00e1tico reads directly and falls back to the browser extension when the direct read fails; Directo never uses the extension. Chat messages are kept on this Mac for 30 days, never synced, and are not sent to Claude unless you ask (Investigar).\n- Settings \u2192 Connections: Test shows its result next to the button, with \"Probando\u2026\" while it runs.\n- Developer \u2192 Collection counters: per day, how many checks and reads each source did and why (timer, refresh, change), and how many Claude jobs ran. Stays on this Mac. It will tell whether Gmail push is worth building.",
+  "pub_date": "2026-12-04T23:33:20Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzhPOEJtT2h4M0ZGYlBybGE1WlRITzdncHZBN05jdTl4UFU4d1RkU0YrbUxmODB5MEI5VG50ZTZFZ3k2RGZhSHJEQmxjQ2dUV3RGK0F3YkNscmlPV0E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDE4MTY0CWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNjEKZ2dQaTBlbE0raVMvaDVySVNZaVBJSTRnNG52Z3ZBY0Qzb05XbHViRmdoV00xNUlXK1hHNGs2N05rdWJYbThvaHhtdjRRaDdXSWFEb0tiY0x2SlVlQUE9PQo=",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.61_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzBoRUdVUTc3UUhFYTdRY3pmc215RHdFTmhITUFOd3BFOHhkQ3VITVdwN05senhTNWZwaUo4azJUTjM3bmNqTFh2L0xITS9XMzB6UXNmK3Mxb2RRa0E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDI3MTg3CWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNjIKNkdHNHhKbE10eFNXWTlsZGpIN3pHeFk5MUNpYWIyMkpYaWFDeCtPZ2xXU0dnUDVDdEFMcUlHNVBZQkFoK2lkOGZMTzk3dE8rZ084TUovc3Y1T2JURFE9PQo=",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.62_darwin-aarch64.app.tar.gz"
     }
   }
 }

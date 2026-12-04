@@ -1,11 +1,11 @@
 {
-  "version": "0.1.58",
-  "notes": "- Time tracking: your answer to \"Where does the time of <folder> go?\" (Teimas / Personal / Don't track) is kept; saving any setting used to wipe it, so the question kept coming back. You'll be asked once more for folders whose answer was already lost.\n- Task window: opens fast even while task sync runs (reads go before queued writes), shows an error with Retry instead of loading forever, and \"Saved, but could not refresh\" when the reload after a save fails.\n- Fewer task syncs from triggers: the Jira trigger runs task sync only when an issue of your synced project changed, at most every 15 minutes.\n- Delete a task from its row menu or its window, with confirmation. A task from Jira or Todoist is only removed in Pancracio and won't be imported again.\n- The board no longer drops tasks past the 50th (bd's default list limit).\n- Network errors say why (DNS, refused, timed out).\n- Sesame groundwork for reading it directly and for My team (not switched on yet: the Connect row comes next).",
-  "pub_date": "2026-12-04T15:15:40Z",
+  "version": "0.1.59",
+  "notes": "- Sesame can be connected in Settings \u2192 Connections with your work email and an API token (stored in the macOS keychain, never shown again). Pancracio then reads your own clock status, time off, schedule and holidays directly, read-only; it never writes to Sesame. \"Read through\" lets you keep Claude.\n- A failing Sesame connection now shows in the Inbox with Reconnect.",
+  "pub_date": "2026-12-04T16:10:44Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzRhY0RQbGhQUllpUjJDd2lBNHF5RWk1dUlvMzZTcStVblNFbjNrc2JnTE1Sbm1OYVZWbFRsRUlHc01BTU11SEN3S2FlSk5xVXFJWVA4NVlKaEFsNWd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzk3MzIyCWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNTgKUWNSSDFJRXNDcXE4ZUFHR0ZFMWVQMUFQaFVadWFieWpwMnRHLzJTc0xtdXQ0a0xuMlc2bkVFTElzeVhrUkpTVlZFWWhIV1lYbThzaGJXcE9rdjFTQlE9PQo=",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.58_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzJWY01XNllSN2MvMU0yc3JDbS9BY096US8yL3Rqa3VDTjNTRUhkeGFVVjh5WmR2bFZsOUZUbDZ0dUtENXZWWjBucjFndjU3M0pQQzc3Q0VSMmhrRWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDAwNjM5CWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNTkKTXJoQTRuc05qNk1ZK0V5WExGUTRwNEdKU2lBYWhwVWczanhsTmFLR0hkbmcxcDhwZmdEajVOajl1bFhaelhZSThQaUZtVC9xbjd1cnlFUmNrbDcxQ3c9PQo=",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.59_darwin-aarch64.app.tar.gz"
     }
   }
 }

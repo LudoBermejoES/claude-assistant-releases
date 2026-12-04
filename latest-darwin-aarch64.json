@@ -1,11 +1,11 @@
 {
-  "version": "0.1.57",
-  "notes": "- Inbox updates by events: connected sources check cheaply for changes and re-read only what changed \u2014 Calendar (sync token), Drive (changes since last check, your own edits ignored), Jira (issues updated since the last check, also runs task sync), GitHub (notifications, free when nothing is new), Todoist (sync token, runs task sync). Toggl keeps its timer (its quota makes a check as costly as a read). A full read still runs every hour as a safety net.\n- Triggers only run for sources read directly; a source you set to \"Read through Claude\" never spends your Claude quota on a trigger. A service that keeps refusing (403) backs off and shows \"stopped\" instead of retrying every minute.\n- Connections show \"Timer every N min: notifications need a classic token\" for GitHub fine-grained tokens.\n- The native character is now the default on macOS (turn it off in Settings \u2192 Character).",
-  "pub_date": "2026-12-04T11:25:08Z",
+  "version": "0.1.58",
+  "notes": "- Time tracking: your answer to \"Where does the time of <folder> go?\" (Teimas / Personal / Don't track) is kept; saving any setting used to wipe it, so the question kept coming back. You'll be asked once more for folders whose answer was already lost.\n- Task window: opens fast even while task sync runs (reads go before queued writes), shows an error with Retry instead of loading forever, and \"Saved, but could not refresh\" when the reload after a save fails.\n- Fewer task syncs from triggers: the Jira trigger runs task sync only when an issue of your synced project changed, at most every 15 minutes.\n- Delete a task from its row menu or its window, with confirmation. A task from Jira or Todoist is only removed in Pancracio and won't be imported again.\n- The board no longer drops tasks past the 50th (bd's default list limit).\n- Network errors say why (DNS, refused, timed out).\n- Sesame groundwork for reading it directly and for My team (not switched on yet: the Connect row comes next).",
+  "pub_date": "2026-12-04T15:15:40Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzdhWXd2anNXcmkyNXZ4MUMxbW43TnY0dzZ6Q0R3ZDY1cW1oUU5QU0RnNjR2SzI2b295MU5PZHJhZzM4ZHc1RG5BTEppVlYvVmNJY1pUR01pZFAzN3c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzgzNDk4CWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNTcKTDJvRXEyZzBwNHhlQmthV0UrV1JzOFpTYmI1UzhnWnJueVFIMlEwSTFEaVdlSWdkZDVLbzF3RHBGeXZHbHR1bGxaWmJ6aVBJMHcrN01LTkl3SkVDQmc9PQo=",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.57_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzRhY0RQbGhQUllpUjJDd2lBNHF5RWk1dUlvMzZTcStVblNFbjNrc2JnTE1Sbm1OYVZWbFRsRUlHc01BTU11SEN3S2FlSk5xVXFJWVA4NVlKaEFsNWd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzk3MzIyCWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNTgKUWNSSDFJRXNDcXE4ZUFHR0ZFMWVQMUFQaFVadWFieWpwMnRHLzJTc0xtdXQ0a0xuMlc2bkVFTElzeVhrUkpTVlZFWWhIV1lYbThzaGJXcE9rdjFTQlE9PQo=",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.58_darwin-aarch64.app.tar.gz"
     }
   }
 }

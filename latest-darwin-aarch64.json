@@ -1,11 +1,11 @@
 {
-  "version": "0.1.55",
-  "notes": "- Mascot: Escape no longer dismisses a permission or question bubble; it waits for an answer and the key reaches the app in front.\n- Connections: rows are left-aligned (they were centred in wide windows).\n- Logs: each background Claude run writes one line with its token usage, cost and duration (no content).",
-  "pub_date": "2026-12-04T06:04:30Z",
+  "version": "0.1.56",
+  "notes": "- Inbox collection groundwork for event-driven updates: per-source trigger state (cursors in `triggers.json`), partial reads of only the sources that changed, and a trigger runner (debounce, away pause, back-off, Retry-After). No service triggers are switched on yet, so behaviour is unchanged until they land.\n- Settings: \"Full read every N minutes\" (default 60, minimum 15) next to the inbox settings.\n- Connections and Inbox show the state of each source's updates (live, checked, timer, or stopped with the reason); a stopped source says so in the Inbox.\n- The inbox timer no longer slips from 15 to 30 minutes and follows your configured interval.\n- Logs: the per-run Claude usage line (`claude run <job>: in=\u2026 out=\u2026`) now reaches the log.",
+  "pub_date": "2026-12-04T10:08:35Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzB1YVhJV08rZCtiV2VSVjl1ZFFKbzExUExtZks4VEdZMDI3TzgxRXUvUkRpTnFmb3ZqQU5LZG9nbExmM1lubnkzelU1NFdHMU5mT2NmeDh3bTZUQVE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzY0MjYyCWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNTUKb2NmQ0NCMFN6blN3Q0Vtdms5dkVrcDZHTGFCcTZFRFlyTVJXUmltNzJmbjJTWmx3eGNnaHBESWc1V0M4ejZCQzFFaTJVM01XNFBKYWVYRVhOWmlLREE9PQo=",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.55_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9Mb3htdWg0ZzF0ZzkyenVMbDVtRkdPMVhIdUtTVzU0dkg1eGRUaEtWd2hHOXY0b0lIbjNmVG5YbHhBQlB1VDJMay9YWENhbkVKN3NQcHp6cU9McnBYOGdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzc4OTA0CWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNTYKRHZielE3UGhNNmlBaElDU3k1bnNyY29SeUVoTzBBRzRod2RiSzFTR2J4ZWtWVG9WVUROalZrY0ZUN3ZwMlNDRmplTkV2citabkFZTVlvQVM4dFNQQmc9PQo=",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.56_darwin-aarch64.app.tar.gz"
     }
   }
 }

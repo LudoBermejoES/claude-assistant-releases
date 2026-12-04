@@ -1,11 +1,11 @@
 {
-  "version": "0.1.60",
-  "notes": "- SupportBee can be connected in Settings \u2192 Connections with the company name, your work email and an API token (kept in the macOS keychain). Test checks who you are; nothing is read into the Inbox yet. Pancracio only reads SupportBee, it never replies or changes a ticket.\n- My team: with Sesame connected, a page shows who on your team is off or clocked in today and the remote-work share per person and for the team. Its data stays on this Mac.\n- Morning and meeting briefs run on Sonnet, and Pancracio can search and read the items it already collected without asking each service again.\n- Tasks: Pancracio ignores BEADS_DIR / BEADS_DB from the shell, so a workspace set in your terminal can no longer redirect your goals.",
-  "pub_date": "2026-12-04T18:19:29Z",
+  "version": "0.1.61",
+  "notes": "- SupportBee tickets in the Inbox, read directly: tickets assigned to you that wait for your reply, and unassigned tickets of your teams. A ticket and its SupportBee notification mail show as one row. SupportBee is checked cheaply for changes like the other sources. Disconnect deletes the cached tickets.\n- Google Chat (Teimas account): Settings \u2192 Connections \u2192 Google can now ask for read-only Chat access. Reconnect, accept in the browser and press Test: it says how many Chat spaces Pancracio can see, or that your administrator blocks it. Nothing is read into the Inbox yet.",
+  "pub_date": "2026-12-04T21:03:01Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzRSVVZiODNQN1p4OHdmaXlVSkVSeHZZMDdWQXJ0bHY3U1BYM0lXSXlqTkdTNWYwL0RpN2RoVnZtUGZzVU5YZWplTm50cXhHM1dPdWVrSGErc0RSMmc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDA4MzQ1CWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNjAKMDNLb1AwQ2g4aW1yS3JSeGdJZUJldTJKRG82aFJaVU9yU01YMmNzRmpzSUhRSEdTOGVxOGd4Wm5QR3JaaEhXOXRqdjRYMlA0TjZyNGlaS2duVVNVRHc9PQo=",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.60_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzhPOEJtT2h4M0ZGYlBybGE1WlRITzdncHZBN05jdTl4UFU4d1RkU0YrbUxmODB5MEI5VG50ZTZFZ3k2RGZhSHJEQmxjQ2dUV3RGK0F3YkNscmlPV0E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDE4MTY0CWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNjEKZ2dQaTBlbE0raVMvaDVySVNZaVBJSTRnNG52Z3ZBY0Qzb05XbHViRmdoV00xNUlXK1hHNGs2N05rdWJYbThvaHhtdjRRaDdXSWFEb0tiY0x2SlVlQUE9PQo=",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.61_darwin-aarch64.app.tar.gz"
     }
   }
 }

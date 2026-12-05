@@ -1,11 +1,11 @@
 {
-  "version": "0.1.65",
-  "notes": "- Google Chat (Teimas account): your conversations are now kept in a local index on this Mac (30 days by default, never synced), so the Chats view on the dashboard fills in and \"Investigar\" can search them when you ask. The first sync can take a few minutes.\n- A quiet Chat is checked cheaply; the timer no longer re-reads it every time.\n- Slack: one refused request refreshes and retries before the connection is marked failing.\n- Docs: Google Chat direct (permissions, what is stored, what reaches Claude).",
-  "pub_date": "2026-12-05T11:48:47Z",
+  "version": "0.1.66",
+  "notes": "- Mascot: clicks, scrolls and drags on the transparent parts of the mascot go to whatever is underneath; only the drawing itself is clickable.\n- Mascot: Settings \u2192 Character has Size (50\u2013200 %) and Opacity when idle (25\u2013100 %). The mascot is fully visible while the pointer is over it or when it changes (speaks, reacts, a bubble), and fades back after 4 s. With macOS Reduce transparency on it never dims.\n- Fix: with the native mascot, the bubble sometimes opened in the wrong place (after a drag, a display change or waking the Mac). It now reads the mascot's real position at click time.\n- Chat: Claude can search and read your connected sources itself (Gmail, Calendar, Drive, Jira, Slack, GitHub, SupportBee) without the Claude account's own connectors.",
+  "pub_date": "2026-12-05T17:16:04Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzJLTFk5c0hkc3kxc1pMYWVDUHdSOXBYMFY1YjdKUzhBKyt1RmV3LzJvK3FHaGVwRDZPYVBzZWUrTXZyNDdvQ21yWGlZQVBsZzR3dkZId1BXVVNvZVF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDcxMzE0CWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNjUKL1pTTXZDTkFXUDc5L3BrRS9LNzJvSTZHMVZPNmVRZU5iOUJpTlkyclpOMnJpQVYzaEd2ZmF0RUhtcTF4V2pSdmNsdVNHLzNsdno2MXduSjdEbGdKRFE9PQo=",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.65_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzBoRzdHbnE1YjJxOWx0R1J3WnlTVE5udTJsN2hRd2Q4aVh2MC9QTTd0dCsyMjFjVHpLK3Zyb2RvTTBUVHVlZEtkMWFQTXRZRklUK3pUSERzSWxXV2dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDkwOTQ2CWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNjYKVFZDVnV0L3h1WE9ySGhVQnpJcHR1cHlnc1lZeGRaMnMvRGY4aCtIbHZrUk9ndlo0aE9MZXVpTW5wN3ZKSkJMcVVteG4rYUYySnZoWCtadkNtOFM2RFE9PQo=",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.66_darwin-aarch64.app.tar.gz"
     }
   }
 }

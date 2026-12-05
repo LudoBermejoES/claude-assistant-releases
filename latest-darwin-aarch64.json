@@ -1,11 +1,11 @@
 {
-  "version": "0.1.64",
-  "notes": "- The \"Now\" bubble for \"no reply from someone\" offers \"Ya no espero respuesta\" (hides it until they write again) instead of Discard; the Today card's menu uses the same words.\n- My team: weekend days are no longer listed as upcoming absences or counted as left out; the 5-minute refresh re-reads only what is on screen.\n- Docs: how each source is read and what happens when it fails, and quick troubleshooting answers.",
-  "pub_date": "2026-12-05T11:33:47Z",
+  "version": "0.1.65",
+  "notes": "- Google Chat (Teimas account): your conversations are now kept in a local index on this Mac (30 days by default, never synced), so the Chats view on the dashboard fills in and \"Investigar\" can search them when you ask. The first sync can take a few minutes.\n- A quiet Chat is checked cheaply; the timer no longer re-reads it every time.\n- Slack: one refused request refreshes and retries before the connection is marked failing.\n- Docs: Google Chat direct (permissions, what is stored, what reaches Claude).",
+  "pub_date": "2026-12-05T11:48:47Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzZ1M3pDdjlIRFVXZ3VuQldQQjJYVVNjekljOTQ4U1NUVmt2WHRUb0x1bnFqMC9UMUVlanJkQlRDbHJJbWRWQ1hkMC9jWks2ZDg0VkdQbFdnMDFpcHdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDcwNDA4CWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNjQKemM3anpkNEcxMWVFTkthd3NsdDhlTk5CKzE0b3VMS2poTmZqMkltNjYySVQ5MGdHZ1dmNWlDb21oZG9XejVCUCtqQjdhNzl0N0FSSjV2aFlMR0lhQVE9PQo=",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.64_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzJLTFk5c0hkc3kxc1pMYWVDUHdSOXBYMFY1YjdKUzhBKyt1RmV3LzJvK3FHaGVwRDZPYVBzZWUrTXZyNDdvQ21yWGlZQVBsZzR3dkZId1BXVVNvZVF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDcxMzE0CWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNjUKL1pTTXZDTkFXUDc5L3BrRS9LNzJvSTZHMVZPNmVRZU5iOUJpTlkyclpOMnJpQVYzaEd2ZmF0RUhtcTF4V2pSdmNsdVNHLzNsdno2MXduSjdEbGdKRFE9PQo=",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.65_darwin-aarch64.app.tar.gz"
     }
   }
 }

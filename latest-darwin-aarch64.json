@@ -1,11 +1,11 @@
 {
-  "version": "0.1.63",
-  "notes": "- Fix: after the Mac slept, one refused Google Chat request marked the whole Google account as failing, so Gmail, Calendar and Drive went through Claude (slower and costly). Now Pancracio refreshes the token and tries once more; only a second refusal or a revoked permission marks it failing, and a network error never does. If your Google row says failing, press Test.\n- Settings \u2192 Connections \u2192 Test writes its result to the log.\n- Chats (dashboard): your Google Chat conversations, awaiting ones first, with search and Clear Chat data. It fills in once the local index syncs (coming next).\n- Investigar can search your Chat when you ask, instead of pasting previews; a quiet Chat is checked cheaply every 2 minutes, and one conversation reported by both the direct read and the extension shows once.\n- Claude usage lines now name the model and the tool count, for the before/after measurement.",
-  "pub_date": "2026-12-05T10:52:06Z",
+  "version": "0.1.64",
+  "notes": "- The \"Now\" bubble for \"no reply from someone\" offers \"Ya no espero respuesta\" (hides it until they write again) instead of Discard; the Today card's menu uses the same words.\n- My team: weekend days are no longer listed as upcoming absences or counted as left out; the 5-minute refresh re-reads only what is on screen.\n- Docs: how each source is read and what happens when it fails, and quick troubleshooting answers.",
+  "pub_date": "2026-12-05T11:33:47Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzNrY2RRL3JnQ3ZodW9meWRKZWZLL3ZmcVR1b3NYVW9yVWlMaWpxSUxhQ0tqUkhEeGJPWFpuZW5oZU1oU2grMmtza0FNYjV5c3NpWmREOFhiTVZOMGdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDY3OTA0CWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNjMKOHJHQVY0Vm1VTmVuRmZwLzVJZnJIcnp6dlhnTFd1c1BybzVydTJ1WU9DZmN3d3I0U1VZV0pTaXp1TzQrWTBRQ2xRcDRGQW1Ta2lpd0lhYzYvR2hLRFE9PQo=",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.63_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzZ1M3pDdjlIRFVXZ3VuQldQQjJYVVNjekljOTQ4U1NUVmt2WHRUb0x1bnFqMC9UMUVlanJkQlRDbHJJbWRWQ1hkMC9jWks2ZDg0VkdQbFdnMDFpcHdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDcwNDA4CWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNjQKemM3anpkNEcxMWVFTkthd3NsdDhlTk5CKzE0b3VMS2poTmZqMkltNjYySVQ5MGdHZ1dmNWlDb21oZG9XejVCUCtqQjdhNzl0N0FSSjV2aFlMR0lhQVE9PQo=",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.64_darwin-aarch64.app.tar.gz"
     }
   }
 }

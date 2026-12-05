@@ -1,11 +1,11 @@
 {
-  "version": "0.1.62",
-  "notes": "- Google Chat in the Inbox, read directly (Teimas account, after you added Chat access): direct messages and group chats waiting for your reply, and mentions in spaces. \"Leer Chat a trav\u00e9s de\": Autom\u00e1tico reads directly and falls back to the browser extension when the direct read fails; Directo never uses the extension. Chat messages are kept on this Mac for 30 days, never synced, and are not sent to Claude unless you ask (Investigar).\n- Settings \u2192 Connections: Test shows its result next to the button, with \"Probando\u2026\" while it runs.\n- Developer \u2192 Collection counters: per day, how many checks and reads each source did and why (timer, refresh, change), and how many Claude jobs ran. Stays on this Mac. It will tell whether Gmail push is worth building.",
-  "pub_date": "2026-12-04T23:33:20Z",
+  "version": "0.1.63",
+  "notes": "- Fix: after the Mac slept, one refused Google Chat request marked the whole Google account as failing, so Gmail, Calendar and Drive went through Claude (slower and costly). Now Pancracio refreshes the token and tries once more; only a second refusal or a revoked permission marks it failing, and a network error never does. If your Google row says failing, press Test.\n- Settings \u2192 Connections \u2192 Test writes its result to the log.\n- Chats (dashboard): your Google Chat conversations, awaiting ones first, with search and Clear Chat data. It fills in once the local index syncs (coming next).\n- Investigar can search your Chat when you ask, instead of pasting previews; a quiet Chat is checked cheaply every 2 minutes, and one conversation reported by both the direct read and the extension shows once.\n- Claude usage lines now name the model and the tool count, for the before/after measurement.",
+  "pub_date": "2026-12-05T10:52:06Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzBoRUdVUTc3UUhFYTdRY3pmc215RHdFTmhITUFOd3BFOHhkQ3VITVdwN05senhTNWZwaUo4azJUTjM3bmNqTFh2L0xITS9XMzB6UXNmK3Mxb2RRa0E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDI3MTg3CWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNjIKNkdHNHhKbE10eFNXWTlsZGpIN3pHeFk5MUNpYWIyMkpYaWFDeCtPZ2xXU0dnUDVDdEFMcUlHNVBZQkFoK2lkOGZMTzk3dE8rZ084TUovc3Y1T2JURFE9PQo=",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.62_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzNrY2RRL3JnQ3ZodW9meWRKZWZLL3ZmcVR1b3NYVW9yVWlMaWpxSUxhQ0tqUkhEeGJPWFpuZW5oZU1oU2grMmtza0FNYjV5c3NpWmREOFhiTVZOMGdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDY3OTA0CWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNjMKOHJHQVY0Vm1VTmVuRmZwLzVJZnJIcnp6dlhnTFd1c1BybzVydTJ1WU9DZmN3d3I0U1VZV0pTaXp1TzQrWTBRQ2xRcDRGQW1Ta2lpd0lhYzYvR2hLRFE9PQo=",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.63_darwin-aarch64.app.tar.gz"
     }
   }
 }

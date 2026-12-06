@@ -1,11 +1,11 @@
 {
-  "version": "0.1.68",
-  "notes": "- Mascot animations: the character breathes, hops when happy, sways while thinking, perks up while listening and shakes its head when something goes wrong. Pemberton also yawns, blinks and moves his beak when he speaks; Otto, Mira, Capi and Br\u00edo have their own hop, and most blink and talk.\n- The animations stop 30 s after the last change and use almost no CPU at rest. With macOS Reduce motion on, the mascot only swaps its drawing.\n- Clicks on the mascot still work in the middle of a hop.\n- Team availability (first part): Claude can look for free slots shared with Teimas colleagues from Google Calendar free/busy. It needs one more Google permission: Settings \u2192 Connections shows a Reconnect note on each Google account.\n- Fix: the app could crash or freeze at start (time tracking read Orca before it was ready; the native mascot locked itself).",
-  "pub_date": "2026-12-06T11:00:21Z",
+  "version": "0.1.69",
+  "notes": "- Team availability: each slot Claude finds comes with a link that opens Google Calendar with the meeting already filled in (title, time, guests).\n- Creating meetings: Claude can create the meeting for you, with a Google Meet link, and email the invitations. Turn it on per account in Settings \u2192 Connections (\"Allow creating meetings\", then Reconnect). Nothing is sent until you press Send in the confirmation, which shows the title, time, guests and the account the invitations go out from; Cancel, or no answer in 10 minutes, creates nothing.\n- Fix: slots in the demo use the real time zone, and times without a zone are read as UTC.",
+  "pub_date": "2026-12-06T12:51:01Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzJ1RC9XZ3g1TkxYcG9XNTFCWmVqd244clVYUlhCMHUxaFQ1dVhtVW1ZVGZiZjUrbXJ3cjQwbkpUclA4Vlk3cGp0eGVXOGM5T2RWclp2cVRqTWhMU2dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTU0NzkyCWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNjgKelk3eHNydHJKaHF6WURONk5qRVp3cmlvRi83Y3Mzd0pjK1hOcTZBR2Q0QkZGNkNCL0oyUk56N1pkQy9CSHpkUUowdEYrV2FhL0tIaTZPRVlVRE5oQnc9PQo=",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.68_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzAyQlkwT0U3b2M3SmxzRXhzOWpQNWlIckRSNjBLSGxYMDdyTmdnbmNtS2x4SURMMkJBSDVYdDN0T2NPcXBHSXNydlhoSUlCUkVEZE9BaU9UODFzMXdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTYxNDQ2CWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNjkKL2JKZWx5aTUxbG5wdzNWaEsyalZ5S2VPb1VvZGk0R2NvbTBhaGlxUHJYVGo0ZzFQS0w5ZTBBSFozZHZlYVArZHV5MzFLampRaWZhbXo4cEN3S0RIQVE9PQo=",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.69_darwin-aarch64.app.tar.gz"
     }
   }
 }

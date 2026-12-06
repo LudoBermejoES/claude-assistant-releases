@@ -1,11 +1,11 @@
 {
-  "version": "0.1.69",
-  "notes": "- Team availability: each slot Claude finds comes with a link that opens Google Calendar with the meeting already filled in (title, time, guests).\n- Creating meetings: Claude can create the meeting for you, with a Google Meet link, and email the invitations. Turn it on per account in Settings \u2192 Connections (\"Allow creating meetings\", then Reconnect). Nothing is sent until you press Send in the confirmation, which shows the title, time, guests and the account the invitations go out from; Cancel, or no answer in 10 minutes, creates nothing.\n- Fix: slots in the demo use the real time zone, and times without a zone are read as UTC.",
-  "pub_date": "2026-12-06T12:51:01Z",
+  "version": "0.1.70",
+  "notes": "- Claude's questions now show in the dashboard chat too, with their buttons: the choices Claude offers, permission requests and the Send/Cancel confirmation before creating a meeting. Answer in the chat or on the mascot; the other copy closes.\n- Privacy: when you approve a free-slot search or a new meeting, the activity list records how many people, not their addresses.",
+  "pub_date": "2026-12-06T13:43:10Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzAyQlkwT0U3b2M3SmxzRXhzOWpQNWlIckRSNjBLSGxYMDdyTmdnbmNtS2x4SURMMkJBSDVYdDN0T2NPcXBHSXNydlhoSUlCUkVEZE9BaU9UODFzMXdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTYxNDQ2CWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNjkKL2JKZWx5aTUxbG5wdzNWaEsyalZ5S2VPb1VvZGk0R2NvbTBhaGlxUHJYVGo0ZzFQS0w5ZTBBSFozZHZlYVArZHV5MzFLampRaWZhbXo4cEN3S0RIQVE9PQo=",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.69_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9Mb3pjTHhxTWdtelFLbnAvc0VvVjRmTlJtZFpBNjFFQzY4dHhMa09IVXdzTWd1ZUJ6QnRDbVEzUHgwRWFDazVsM2crWHdzWXBqNERLcHJRalZTVDVMN0FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTY0NTc2CWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNzAKcmt5ZmMxWm4rNERraGF2R3o2eVBDRTk0ejQ0V01EZjN3NXRXYzZGLyt4REN5QXZ4SDRqbDcwMUhvQ0V6RkNIRGZ2UCtiWXJEQmRzUG5nOVRwSGZqRHc9PQo=",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.70_darwin-aarch64.app.tar.gz"
     }
   }
 }

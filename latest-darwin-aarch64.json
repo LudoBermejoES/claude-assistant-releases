@@ -1,11 +1,11 @@
 {
-  "version": "0.1.70",
-  "notes": "- Claude's questions now show in the dashboard chat too, with their buttons: the choices Claude offers, permission requests and the Send/Cancel confirmation before creating a meeting. Answer in the chat or on the mascot; the other copy closes.\n- Privacy: when you approve a free-slot search or a new meeting, the activity list records how many people, not their addresses.",
-  "pub_date": "2026-12-06T13:43:10Z",
+  "version": "0.1.71",
+  "notes": "- Shared decisions: with sync between computers on, what you decide in the Inbox and in Now follows you to your other computers. A mail marked \"Already answered\", a \"Not now\", a discarded pick or a task you deleted stays that way everywhere after the next sync, or within seconds between paired computers that are awake. Only ids travel, never the subject, sender or text.\n- Sync: if rclone is not installed, Settings \u2192 Data and sync has a \"Download rclone\" button. It downloads a fixed rclone version from rclone.org, checks its checksum and keeps it in the app's data folder. An rclone you installed yourself always comes first.\n- The rclone lookup also works on Linux and Windows, with the install command for each system.\n- The terminal app's Now panel uses the same shared decisions.\n- Claude no longer offers to create a task in Jira or Todoist: the task sync already does it after the brief.",
+  "pub_date": "2026-12-06T21:13:10Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9Mb3pjTHhxTWdtelFLbnAvc0VvVjRmTlJtZFpBNjFFQzY4dHhMa09IVXdzTWd1ZUJ6QnRDbVEzUHgwRWFDazVsM2crWHdzWXBqNERLcHJRalZTVDVMN0FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTY0NTc2CWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNzAKcmt5ZmMxWm4rNERraGF2R3o2eVBDRTk0ejQ0V01EZjN3NXRXYzZGLyt4REN5QXZ4SDRqbDcwMUhvQ0V6RkNIRGZ2UCtiWXJEQmRzUG5nOVRwSGZqRHc9PQo=",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.70_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzlKRW5oNGRDYW1ZTlVORmxTaFFzQXRhS2hLWFdnNXVzSTdQTWhWN3IwZitVQ2FRNjlIalZyTHJoVEN4MVFIeDJrWEpiU0RDMkVhZEZ3Z013WWw0QXc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTkxNTcwCWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNzEKRFJsT1pCZUgvVDJQbFE2Qk4zY2tRNEJ5NWF6NmxDL1luQzcwcFV1S0xuYXF5dHlUM01mYTRZYmpOYVI5TjMvaHJraDdoaUhPek5ENkZFVGFGRmZxQVE9PQo=",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.71_darwin-aarch64.app.tar.gz"
     }
   }
 }

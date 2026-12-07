@@ -1,11 +1,11 @@
 {
-  "version": "0.1.73",
-  "notes": "- Faster tasks: the app keeps the task list in memory and refreshes it only after a change, or after a minute at most. Opening the board or a task no longer waits for `bd`, and background jobs no longer list every task one after another.\n- Deleting a task still checks the latest list right before it deletes.",
-  "pub_date": "2026-12-07T11:14:20Z",
+  "version": "0.1.74",
+  "notes": "- Meetings: Claude can now add a description when it creates a meeting. The description goes in the Google Calendar invitation and appears in the Send/Cancel confirmation before anything is sent. A long description is shortened in the confirmation and sent in full.",
+  "pub_date": "2026-12-07T11:59:53Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzZveGNNUFhLVDlsY0xORXlWdHA5L2FFU0JpUHhzbURvSzE4MTJuODNYL2czcFEzcndmZDY5dHc3eEdzaEE5TzBmQnZUNDRGSXFNN2szeTA0WkI5UFFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjQyMDQwCWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNzMKN0RvaDhCcjZ0eko3UVM3eWlRcjc3OHovaE5nWUNXYnVnL3M4dHhCc2UxVHF2a3RHK1NCaXFVclE1S3Q3ZEJMMFdnZWlaMVVWYWUwaFY2UHllTGkwQkE9PQo=",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.73_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzZZTTdUZG1WUElQZ3NLOTIvQUVYRkRYSFdPRlhwOEZwdkFHYm5zVjdhYnhMNUx2TGt6RndvNFhMRjJQWjhKM3BlV2dOa25WbzhOdWhEZnJYdHVJOFFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjQ0Nzc2CWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNzQKZFFKRStFRWozeXBwRmtuNzZSazdYQTYrdm1QL1BMeldrc0NrbjEwb0tBM05mWFgxODBxS2NHSW1EZEowYVR5WWlpSTdIY0pua2U2eHJKcll1aEppQXc9PQo=",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.74_darwin-aarch64.app.tar.gz"
     }
   }
 }

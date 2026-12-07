@@ -1,11 +1,11 @@
 {
-  "version": "0.1.74",
-  "notes": "- Meetings: Claude can now add a description when it creates a meeting. The description goes in the Google Calendar invitation and appears in the Send/Cancel confirmation before anything is sent. A long description is shortened in the confirmation and sent in full.",
-  "pub_date": "2026-12-07T11:59:53Z",
+  "version": "0.1.75",
+  "notes": "- Shared decisions: if a file from another computer cannot be read for a moment, this computer waits and tries again instead of writing its own decisions over that computer's changes.\n- Character: changing the character or the drawing mode no longer leaves its window ignoring clicks. After you move or resize it, clicks on the empty corners still reach the window behind. Resizing keeps the character on the screen it is on now.",
+  "pub_date": "2026-12-07T12:37:39Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzZZTTdUZG1WUElQZ3NLOTIvQUVYRkRYSFdPRlhwOEZwdkFHYm5zVjdhYnhMNUx2TGt6RndvNFhMRjJQWjhKM3BlV2dOa25WbzhOdWhEZnJYdHVJOFFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjQ0Nzc2CWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNzQKZFFKRStFRWozeXBwRmtuNzZSazdYQTYrdm1QL1BMeldrc0NrbjEwb0tBM05mWFgxODBxS2NHSW1EZEowYVR5WWlpSTdIY0pua2U2eHJKcll1aEppQXc9PQo=",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.74_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9Mb3kyWmhPUFBRNXgxRFdwdzk4ZmNUYzZYVnI0V1Q0YnJIQ2RTNUNtSXc5Slk5eTJ6UGozSjkvVVFnUTdPMUNtRjRTYmUvSlR5T3Bjc1lBQjBZTnF0UFE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjQ3MDQ3CWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNzUKdUt5NHg4M1Y5MUR4VjlzL2xzVDQ4c3ovWFFmUVVRVjVMcVU4dVdkcG9FNmpZelpuUFFWZm00UGhSSVhHYVhLQ0ZvcnI5bE1DQkF6emhGYXZlcTlwQnc9PQo=",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.75_darwin-aarch64.app.tar.gz"
     }
   }
 }

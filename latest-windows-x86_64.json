@@ -1,11 +1,11 @@
 {
-  "version": "0.1.79",
-  "notes": "- Windows: Pancracio no longer opens console windows for Claude and the other tools it runs in the background.\n- Windows: **Open the dashboard** shows it again. A dashboard closed while minimized used to come back with no size, so it looked like nothing opened.",
-  "pub_date": "2026-12-08T15:40:52Z",
+  "version": "0.1.80",
+  "notes": "- Windows: connections work on computers where the Windows Credential Manager is turned off or broken. Pancracio keeps their secrets in its own file, encrypted for your Windows user (as Chrome and Git do).",
+  "pub_date": "2026-12-08T15:57:35Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9Mbys4RHlQZXUycG9odEFVSlk2bUNQV0lGckJtNDZBOEk2Wkg5VWJHSkdWQ1pxQjN6VndsbkVpZmxGSzZvWkdJeTRRR1RPemVPKzUwbFdXNmt5cVZlR1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQ0NDM2CWZpbGU6UGFuY3JhY2lvXzAuMS43OV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjc5Cis2Q05GbTBLTWp2TlU5czZXckVodU5QNFB3YUUvNHhjakhrVTlMYk1MWFNZVUtVbFNHQzc3Z01BQkpRNStJa0ZMQmJxWUdhczA2Vi9lTDZHVjJVUkF3PT0K",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.79_windows-x86_64.setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzNVKzgyNXU2eVd0NzFjZWIvZk5vREFZdWhlNzV5TUNhelFhbFgxTE9qUmZpQjFuTzFJdkdZaWJySzFGaXJYMHVQRFVqRTh6UkxjeGFmSjdXcERCNlFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQ1NDM5CWZpbGU6UGFuY3JhY2lvXzAuMS44MF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjgwClVZT1QyZDczV0dKcktTS0wyVE9pZS9WY09sTVdHampmM2IrT0RQamtKNW01bUcycWdTNzhFZUQ3cVB6Uk0xcW5GMGRzZkQ0eGc5ZmRXTE1INUNWU0RnPT0K",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.80_windows-x86_64.setup.exe"
     }
   }
 }

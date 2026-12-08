@@ -1,11 +1,11 @@
 {
-  "version": "0.1.76",
-  "notes": "- Voice: talk to Pancracio. In the mascot chat, tap the microphone and speak; the turn ends by itself after a short pause, or tap again. Hold the button (or hold \u2318\u21e7Space for more than half a second) to talk while you hold it. Escape cancels. The words show while you speak and go to the chat when you finish; turn off \"Send when I finish talking\" in Settings \u2192 Claude \u2192 Voice to review them first.\n- Speech is recognised on this Mac with the Parakeet model, an optional 670 MB download from Settings \u2192 Claude \u2192 Voice. Audio never leaves the computer and is not kept. macOS asks for the microphone the first time.\n- The character listens while you talk and moves with your voice.\n- Fix: mail you marked \"Ya no espero respuesta\" / \"Already answered\" no longer comes back when nothing new arrived in the thread.",
-  "pub_date": "2026-12-08T10:28:58Z",
+  "version": "0.1.77",
+  "notes": "- Character: click it to open the chat, click it again to close it. Dragging it still only moves it.",
+  "pub_date": "2026-12-08T10:45:51Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9Mbzc0NDFzUW5ZdENuL1RtWk83SXNNcFhKc0I4WmFFdkRWaHBVM0dEczhZak80Qm90c1BSTnBQS0NDUWpmeGNPcm5YeU5SL0x1ZDhMNHZQblJVNDhSckFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzI1NzAzCWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNzYKd1BWeWdvNDhjLzBtZ3EvTXFUV2hTQk1USmdEdTRXN291dlVnclJiTGV5WWV1V0VKQVpqbHM0dnFjRkx6ZHRveEtxei82SXVGVXVXcnJIbzIrTkMyQXc9PQo=",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.76_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzNsdnoreml4dVVFcnpSTTQyLzFtSHkycC9GanhVSksxNDNBckFCOVQwSEQ5S2krNjlBQU1hMzdERUtmdWtaYllQa2ZGaks4UEo5dDlrZFdZcnh5N2dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzI2NzM4CWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNzcKNzFxY2ZwZUhyWHEyTWh0K0xOY3lqNVdmMk13V0FtTnFaUXJVZlZSall3Tks5bUF2Y2VmZEU5bnZuam9YVWxNanJqQ0x5K3Nqcmx6VE5VbkxuT2JTQ1E9PQo=",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.77_darwin-aarch64.app.tar.gz"
     }
   }
 }

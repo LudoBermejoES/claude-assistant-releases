@@ -1,11 +1,11 @@
 {
-  "version": "0.1.22",
-  "notes": "- Personal Gmail links, for real: the app builds them itself.",
-  "pub_date": "2026-12-01T17:09:21Z",
+  "version": "0.1.78",
+  "notes": "- Tasks no longer sync through GitHub. Each computer keeps its own copy in a folder on your cloud remote (Settings \u2192 Data & sync), and the computers merge each other's changes. A sync holds your tasks for seconds instead of more than a minute, so deleting or editing a task no longer waits for it.\n- Your existing tasks move over by themselves on the first sync once a remote works. Nothing is lost, including changes that never reached GitHub. The GitHub repository is left as it is; delete it when you like.\n- Settings \u2192 Data & sync: **Connect Google Drive** signs in with the Google client you set up in Connections and sets up the remote for you, with no terminal. Pancracio only sees the files it creates in your Drive. Use it on each of your computers.\n- When a sync fails, Data & sync shows rclone's own reason instead of \"rclone failed\", and offers to reconnect Google Drive when its sign-in has expired.\n- Setup on a new computer: **Create new** or **Join my other computers**; no repository address is asked.",
+  "pub_date": "2026-12-08T15:06:50Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9Mbzk0VzRFenUxelJhQkF0bzZVd3pQZElTbk8vR0N2Y1paRjgwb3dZN2k0NVN2K0RXeXVzUmFhVysyblJoeE1RQUFEeHhOYXVDdGMyQytFdUxIMkR4dWdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQ0OTU4CWZpbGU6Q2xhdWRlIEFzc2lzdGFudF8wLjEuMjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4yMgpINzRTZ0ZyTTk5MmRJVWd5ZEYzdTFwanFVN2h6MjNnRGl3M0Z5NXF4S3JnWW9RUEhrMGRvNk9xYzNJem1iRVA4eTRDUERCd0h1YU9iRWtXU2I3dXpEQT09Cg==",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/ClaudeAssistant_0.1.22_windows-x86_64.setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzBYeUNOekQzZWNuVHpkcFFhcjNIQzJQSXNXRWFGVVFUN25nWnJjQVNLL21LUWNQTnFGVm12VGxVNkVhejFDSFRnSWt1V1ZuV0dTbTRqRTZ5eHFrd0FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQyMTUzCWZpbGU6UGFuY3JhY2lvXzAuMS43OF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjc4CkN1dk4yN0I4bDIwbmY0dGxqeW5BUXdZY0F4SldISERHblU0bndraDF0ZlBjYWdnd2FwaS9CejlvZHJacGpGcy9XY2RJYzZzQTl6K1h3V0gwWFhpNkNnPT0K",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.78_windows-x86_64.setup.exe"
     }
   }
 }

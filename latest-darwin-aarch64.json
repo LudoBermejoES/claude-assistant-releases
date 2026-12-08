@@ -1,11 +1,11 @@
 {
-  "version": "0.1.77",
-  "notes": "- Character: click it to open the chat, click it again to close it. Dragging it still only moves it.",
-  "pub_date": "2026-12-08T10:45:51Z",
+  "version": "0.1.78",
+  "notes": "- Tasks no longer sync through GitHub. Each computer keeps its own copy in a folder on your cloud remote (Settings \u2192 Data & sync), and the computers merge each other's changes. A sync holds your tasks for seconds instead of more than a minute, so deleting or editing a task no longer waits for it.\n- Your existing tasks move over by themselves on the first sync once a remote works. Nothing is lost, including changes that never reached GitHub. The GitHub repository is left as it is; delete it when you like.\n- Settings \u2192 Data & sync: **Connect Google Drive** signs in with the Google client you set up in Connections and sets up the remote for you, with no terminal. Pancracio only sees the files it creates in your Drive. Use it on each of your computers.\n- When a sync fails, Data & sync shows rclone's own reason instead of \"rclone failed\", and offers to reconnect Google Drive when its sign-in has expired.\n- Setup on a new computer: **Create new** or **Join my other computers**; no repository address is asked.",
+  "pub_date": "2026-12-08T14:26:45Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzNsdnoreml4dVVFcnpSTTQyLzFtSHkycC9GanhVSksxNDNBckFCOVQwSEQ5S2krNjlBQU1hMzdERUtmdWtaYllQa2ZGaks4UEo5dDlrZFdZcnh5N2dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzI2NzM4CWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNzcKNzFxY2ZwZUhyWHEyTWh0K0xOY3lqNVdmMk13V0FtTnFaUXJVZlZSall3Tks5bUF2Y2VmZEU5bnZuam9YVWxNanJqQ0x5K3Nqcmx6VE5VbkxuT2JTQ1E9PQo=",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.77_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzhhalVvcjFydFNqcGNScXMxazlZMFk2ajVQdktueWUyRWhwWEFoK2VXREN3RUd1d3dJRnZ2c0k4bDM1VWpaSDZjdmhSbEhkN0RQVHl3eTFiR0hsSkFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzM5OTg5CWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNzgKUmJLeXF5aTBCMlVja3d1VEtod2I5YVU3V3J4TEl1cnFlVGJkUEQwSllDdWZsQ3lqWDIyeklZcUZEWElrSUE1VnI4UUI0eGRteDRuRXQyTzBxTVVWQXc9PQo=",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.78_darwin-aarch64.app.tar.gz"
     }
   }
 }

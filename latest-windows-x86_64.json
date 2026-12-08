@@ -1,11 +1,11 @@
 {
-  "version": "0.1.81",
-  "notes": "- Goals: Pancracio installs beads by itself the first time you open Goals, on Windows, macOS and Linux. If the install fails, Goals says why and **Install beads** tries again.\n- Data & sync: you choose which Google account Google Drive uses, and Pancracio shows the address your tasks sync with.\n- A new Google account asks to create meetings on its first sign-in (Allow creating meetings starts ticked).",
-  "pub_date": "2026-12-08T20:13:25Z",
+  "version": "0.1.82",
+  "notes": "- Windows: Goals can join the tasks of your other computers again. Setting up failed with \"invalid remote url\".",
+  "pub_date": "2026-12-08T20:39:19Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzBxbmVHbUZiU21oYWozU0F6bHhKTmFYeVFMYXp5WDN1aUIyaW1uM25seVVUeElRSXptNlR0ZlRsUng1c05QdStRb082TkYzYndWRmxNVjJ1bDEwUVE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzU4ODk1CWZpbGU6UGFuY3JhY2lvXzAuMS44MV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjgxCm9rZ3NXbEtTamxBMVJGNDNBK3NuK25mK3BnNG1rZ0JGRkVxLzFuMlZtQnBTb1N6TWFTZlhTRkFSWVE3dEpzb0pzYVEyMk5yVWlJWEJvdTI0VUtRdUNRPT0K",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.81_windows-x86_64.setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzVFaUZaYXNWczNDVDBGeitoUGNveWdOMWVGWC94SW9BRnh3RElEYzVEZnc2NlpNVE1jWmhlZDR2d1RKejEvQW5uR1dpN2tlYXdGR1dxVjQ2WDltT0FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzYyMzUwCWZpbGU6UGFuY3JhY2lvXzAuMS44Ml94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjgyCjIzbzkwb2c0clJqU05aSzhGSU55bmQvZWNZYkhRaTBueVpEZ0xpNzhieFVHaXQ2Nk1nTXd3OE44K1V6WjlpMDNRanNQYmxTYktSYm55S3JmemRYcUN3PT0K",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.82_windows-x86_64.setup.exe"
     }
   }
 }

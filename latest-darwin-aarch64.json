@@ -1,11 +1,11 @@
 {
-  "version": "0.1.82",
-  "notes": "- Windows: Goals can join the tasks of your other computers again. Setting up failed with \"invalid remote url\".",
-  "pub_date": "2026-12-08T21:17:40Z",
+  "version": "0.1.84",
+  "notes": "- My computers: computers that sync the same folder (for example Google Drive) pair by themselves, with no code to copy. A computer you unpair stays unpaired.",
+  "pub_date": "2026-12-09T09:50:49Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzlyL1cvSVE0TkoxUVExYTBmOXYvZU0vdU5BTi9QMW1kYURIVkRPb1gyVjZoNmRISU5xOHRHazlXNWVUUmV0aS9Cc2ZGYm1QQTFZeHgvQTNURUExbWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzY0NjQxCWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuODIKMVFrSkwwa3hjMTdOa2tIcW1VRld1QTNsSUprT1hRaWpGWFAwei9jMXk4dGFtSkRNbXdzN042VVVpR01HYjVIUnhlTFQzbElJNFQ5Mkh1Tk5VL3crQlE9PQo=",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.82_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9Mb3huMDdXeXk2Njd0Z3dLUnhMc01UV1BFcUthcW02SWl2UDhlUmhDNkswZmswUERWa1NVYVozWXlMK0VmdXByOHNPMXNpVENURUpzbnpweDVxek5NcHdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODA5ODM0CWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuODQKY0lBb1B4dXNtRERsWEtudENScTVZNHEyd1YyZG1mMCtaREl2TFlkOWdCelVEQi9mM09LVHlDbWI4RlEzekJPM05HbHNra2hNek1kYmxOM3pOaDl4QXc9PQo=",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.84_darwin-aarch64.app.tar.gz"
     }
   }
 }

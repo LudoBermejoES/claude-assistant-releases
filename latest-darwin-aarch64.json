@@ -1,11 +1,11 @@
 {
-  "version": "0.1.89",
-  "notes": "- Now: a follow-up (a task labelled follow-up, or whose title starts with \"Seguimiento\" or \"Follow up\") stays out of Now until its due day, and that day shows \"Time to follow up\". A task created from a mail where you wait for someone's answer is a follow-up by itself, Claude can mark one, and the task window has a Follow-up box.\n- Now: a due date counts as \"due soon\" only in the last 2 days (5 for P0 and P1). Further away, priority decides.\n- Terminal app (`pancracio tui`): every dashboard view is there (Today, Goals and tasks, Inbox, Chat, Google Chat, Agents, My team, Time and activity, and Settings to come), with `g` for a view menu. With Pancracio open it does what the dashboard does: edit, defer and delete tasks and goals; every Inbox action, grouped like the dashboard; new and earlier conversations (Ctrl-N, Ctrl-E); Google Chat search; My team periods; assigning time and the activity log.",
-  "pub_date": "2026-12-09T19:22:30Z",
+  "version": "0.1.90",
+  "notes": "- Terminal app: Settings are there too. Appearance, Claude, Schedule, Data and sync, and Connections, changed through the same path as the dashboard so they reach your other computers the same way. Tokens are typed in a hidden field and dropped once sent. Disconnect, Remove, Unpair and Install ask first.\n- Terminal app: what stays in the dashboard, and why: turning auto-approve on, the activity privacy lists, and adding a Google account (it needs the client file). Anything that can reach the terminal's channel could otherwise change them.\n- Safety: the sync destination must be one of your rclone remotes, the Jira site must be https, and opening an agent only opens terminal apps from Applications.\n- The terminal Inbox groups mail from the same sender and shows \"updates stopped\" like the dashboard.",
+  "pub_date": "2026-12-09T20:54:12Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9Mb3lWSG1XRXhBUEVUbFRaSmUxK25hZ0diK3J0Ky9TK1p1UE9ZNFJ0OXhVVWRNbXJ5b1lReXFwWEM0NlZwWVpMdXpxSExJTTRpaUVJdGFjcDA2WGptZ3drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODQ0MTE5CWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuODkKWU5ycngxYllOYzFUcE1oUDBCbnNJVFpXNWQ3MUorTkEvbEY4d3dMcTJCS2RiTjFoelRuRmQvM0h6VVpDQU1EYXBuNUcvbUdSZjVocXVsSHNoMnVmQkE9PQo=",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.89_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9Mb3h3UWtoWk05OTZRV0JIQ2c2QWsrL0FBeUhpNzRiUTQwU0FRU1FNZ0Z5ZEpLNGhwUVFRdVorTW5HenRNSFhBdUJ1TFVkenZyOFpQZ1h2akZpdEJxNHdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODQ5NjM1CWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuOTAKaDVyV3pnWG5xMGtKWTNkYVE2cWw3d1AyUUxlckNoa0hublEyRy95Y0RDZkFicXdGcDlBTmJxSVNlTWFYd2h2RFN4NkwzSUlkMTZXVHlMU0N1Z2JXQ2c9PQo=",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.90_darwin-aarch64.app.tar.gz"
     }
   }
 }

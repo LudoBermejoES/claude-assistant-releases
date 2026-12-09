@@ -1,11 +1,11 @@
 {
-  "version": "0.1.82",
-  "notes": "- Windows: Goals can join the tasks of your other computers again. Setting up failed with \"invalid remote url\".",
-  "pub_date": "2026-12-08T20:39:19Z",
+  "version": "0.1.83",
+  "notes": "- Windows: Goals sync no longer stops with \"the remote 'self' is file://C:/..., expected file:///C:/...\".",
+  "pub_date": "2026-12-09T06:41:23Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzVFaUZaYXNWczNDVDBGeitoUGNveWdOMWVGWC94SW9BRnh3RElEYzVEZnc2NlpNVE1jWmhlZDR2d1RKejEvQW5uR1dpN2tlYXdGR1dxVjQ2WDltT0FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzYyMzUwCWZpbGU6UGFuY3JhY2lvXzAuMS44Ml94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjgyCjIzbzkwb2c0clJqU05aSzhGSU55bmQvZWNZYkhRaTBueVpEZ0xpNzhieFVHaXQ2Nk1nTXd3OE44K1V6WjlpMDNRanNQYmxTYktSYm55S3JmemRYcUN3PT0K",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.82_windows-x86_64.setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9Mb3lsUGtyTXJUbTVZS2NDZndGR1NkdzZmS2RBNEYzOGhHSk0yZkxpaTU2eThncHJLTXgzVHFhS1pMeGhQMzR3OGdCRVZFTEZUbE9NM2gzV3dPQWlPL3cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Nzk4NDcxCWZpbGU6UGFuY3JhY2lvXzAuMS44M194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjgzCkI3WmxlZGRseUpMNTBLV1FYZFlyZWtmeVN5bi9HZlV6enJlcGVVSkJTdWZKUjBOSjR0Rk5GdGtMZy85M2pramQ1Y3pxQkwxcEhYTXg0eVlJWENFaERnPT0K",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.83_windows-x86_64.setup.exe"
     }
   }
 }

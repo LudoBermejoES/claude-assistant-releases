@@ -1,11 +1,11 @@
 {
-  "version": "0.1.86",
-  "notes": "- Chat: **Earlier conversations**, next to New conversation, reopens a past conversation from this computer. Claude remembers it, and it stays open after a restart. If Claude Code already removed it (after 30 days), you still see the messages and what you write starts afresh.\n- Chat: when Claude Code no longer has the saved conversation, messages no longer fail with \"Claude Code stopped unexpectedly\".\n- Sync: decisions and shared settings reach your other computers about 10 seconds after you make them, instead of up to 15 minutes later.",
-  "pub_date": "2026-12-09T15:49:43Z",
+  "version": "0.1.88",
+  "notes": "- Chat: Claude can archive mail and add or remove labels in a Gmail account connected in Pancracio, with Pancracio's own connection, so it no longer depends on the Google plugin of Claude Code. It asks first, and it can never send, trash or delete mail. The activity list records the account and how many threads, not their subjects.",
+  "pub_date": "2026-12-09T16:53:51Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9Mbzg2emRDUmN6bWJ0ZEpSb2Y0dFBja1VuSWpDMkVwZWQ5endGaG9yeXlIMmdPY25ZUzRvZkNGTC9yb3V0di9hdTVyOFlQdXI4dGlhUFcwcG1Jc2dTZEEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODMxMzY0CWZpbGU6UGFuY3JhY2lvXzAuMS44Nl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjg2CmJ2NU01dXFXdHFMR3NidTF1WlA3cU5GeDh0djVXU0dWRjUrWDBrZlJlVEJnQnhNcVlOcFlRN2tHd2t3ZU11ZGlXc25SR2xWcDh4bk1wWmc3UjdNL0R3PT0K",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.86_windows-x86_64.setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzQrcFhvK0toMUdoRXN4T2pMb2o3V0svenNLbXpOWW5wZmE5S1pSSHpSY2pOUi9NV0p3Q2tURFdzWkREK1liWkE4TkRLUmlOUGdjYm9NSTJnT3QzL2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODM1MTUzCWZpbGU6UGFuY3JhY2lvXzAuMS44OF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjg4CnM4TWpCU0pXNzduZXFhZ1NVTWFlQWk4MVQvRElhSEJGeHRDVnVQQ0FDYXZrSmVsZWNoV3RydHBuQzlNa3dUbmJUVGI2eE53a1dPNDV1VGRGMUl4aER3PT0K",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.88_windows-x86_64.setup.exe"
     }
   }
 }

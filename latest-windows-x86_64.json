@@ -1,11 +1,11 @@
 {
-  "version": "0.1.85",
-  "notes": "- Connections: a computer never deletes a token, an account or a cache because another computer does not have it. Only Remove or Disconnect on that computer deletes. Each computer keeps its own list of connections.\n- Shared settings merge setting by setting: the latest change of each one wins, and a new computer takes the existing settings instead of writing its defaults over them.",
-  "pub_date": "2026-12-09T11:08:35Z",
+  "version": "0.1.86",
+  "notes": "- Chat: **Earlier conversations**, next to New conversation, reopens a past conversation from this computer. Claude remembers it, and it stays open after a restart. If Claude Code already removed it (after 30 days), you still see the messages and what you write starts afresh.\n- Chat: when Claude Code no longer has the saved conversation, messages no longer fail with \"Claude Code stopped unexpectedly\".\n- Sync: decisions and shared settings reach your other computers about 10 seconds after you make them, instead of up to 15 minutes later.",
+  "pub_date": "2026-12-09T15:49:43Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzJFM2xWOWpXT295d3Z0bnNMR2EyN1pqNG94Z1RxbnE2dkt0cFpkdDVhd1lmSWU4OVJsWDdNT1BrMFhKa2VjUkg1bGVJN3RGdk9LRzdBNTFDV2ZNdHdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODE0NTA5CWZpbGU6UGFuY3JhY2lvXzAuMS44NV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjg1ClRoV0hvUjhvcU9zbHF2UkpHQVFHV0taN2JHSWNlZW1GSkkrVkxHTHNBRjNKUlRlTGY0UUprTmhFaDdRWFV4MGpZTTMxczU3T2lvZHQyV1g3Rk9NYkFnPT0K",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.85_windows-x86_64.setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9Mbzg2emRDUmN6bWJ0ZEpSb2Y0dFBja1VuSWpDMkVwZWQ5endGaG9yeXlIMmdPY25ZUzRvZkNGTC9yb3V0di9hdTVyOFlQdXI4dGlhUFcwcG1Jc2dTZEEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODMxMzY0CWZpbGU6UGFuY3JhY2lvXzAuMS44Nl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjg2CmJ2NU01dXFXdHFMR3NidTF1WlA3cU5GeDh0djVXU0dWRjUrWDBrZlJlVEJnQnhNcVlOcFlRN2tHd2t3ZU11ZGlXc25SR2xWcDh4bk1wWmc3UjdNL0R3PT0K",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.86_windows-x86_64.setup.exe"
     }
   }
 }

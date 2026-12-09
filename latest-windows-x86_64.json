@@ -1,11 +1,11 @@
 {
-  "version": "0.1.83",
-  "notes": "- Windows: Goals sync no longer stops with \"the remote 'self' is file://C:/..., expected file:///C:/...\".",
-  "pub_date": "2026-12-09T06:41:23Z",
+  "version": "0.1.84",
+  "notes": "- My computers: computers that sync the same folder (for example Google Drive) pair by themselves, with no code to copy. A computer you unpair stays unpaired.",
+  "pub_date": "2026-12-09T09:28:53Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9Mb3lsUGtyTXJUbTVZS2NDZndGR1NkdzZmS2RBNEYzOGhHSk0yZkxpaTU2eThncHJLTXgzVHFhS1pMeGhQMzR3OGdCRVZFTEZUbE9NM2gzV3dPQWlPL3cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Nzk4NDcxCWZpbGU6UGFuY3JhY2lvXzAuMS44M194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjgzCkI3WmxlZGRseUpMNTBLV1FYZFlyZWtmeVN5bi9HZlV6enJlcGVVSkJTdWZKUjBOSjR0Rk5GdGtMZy85M2pramQ1Y3pxQkwxcEhYTXg0eVlJWENFaERnPT0K",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.83_windows-x86_64.setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzJjZlJUZFQ2VC9BT1drQW01bkcwa3lKZ0VPUGNFYXRBSVZRU2dCMUFMVjNRdHRPVWMvYUh4Vy95eXRHUHpHd2EzQm4xZmJJQjRFVjRkOTJwVGxUc1E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODA4NTIyCWZpbGU6UGFuY3JhY2lvXzAuMS44NF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjg0Cmk0a3F3T3NvSjBPMFAzdExib0xFWkR4V3M4aUlHU1lHQUo4bGs3UUxKTlBNNDJCdmZ5cGNrSzRobG5xUjJyQWxtYjFIL3ZqSkU5Z3BmTmpROHd2NkJRPT0K",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.84_windows-x86_64.setup.exe"
     }
   }
 }

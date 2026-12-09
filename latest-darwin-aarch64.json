@@ -1,11 +1,11 @@
 {
-  "version": "0.1.88",
-  "notes": "- Chat: Claude can archive mail and add or remove labels in a Gmail account connected in Pancracio, with Pancracio's own connection, so it no longer depends on the Google plugin of Claude Code. It asks first, and it can never send, trash or delete mail. The activity list records the account and how many threads, not their subjects.",
-  "pub_date": "2026-12-09T16:08:10Z",
+  "version": "0.1.89",
+  "notes": "- Now: a follow-up (a task labelled follow-up, or whose title starts with \"Seguimiento\" or \"Follow up\") stays out of Now until its due day, and that day shows \"Time to follow up\". A task created from a mail where you wait for someone's answer is a follow-up by itself, Claude can mark one, and the task window has a Follow-up box.\n- Now: a due date counts as \"due soon\" only in the last 2 days (5 for P0 and P1). Further away, priority decides.\n- Terminal app (`pancracio tui`): every dashboard view is there (Today, Goals and tasks, Inbox, Chat, Google Chat, Agents, My team, Time and activity, and Settings to come), with `g` for a view menu. With Pancracio open it does what the dashboard does: edit, defer and delete tasks and goals; every Inbox action, grouped like the dashboard; new and earlier conversations (Ctrl-N, Ctrl-E); Google Chat search; My team periods; assigning time and the activity log.",
+  "pub_date": "2026-12-09T19:22:30Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzdkbUhMTDNSc0ZsTnlDbzdzMDZ3QXlINFIxZ29SbWFoMWQ0aCtISkpVT21rNnZVT04wR3FFZ3E3VmlMWnZWcm4xZEluSlY5ZUU4bzUycU8rRUR2S1FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODMyNDczCWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuODgKOS82cVNCbklTOHlhdUxlRU9JNDhmcVZOVEkvYWVPdWRDOGFKOEs0dmVYSnpKN0dTcURaeXMrU096eUI0ckU0UlVmb2lzQzZiOVQ1ZW5DOW1acmQ1Q3c9PQo=",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.88_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9Mb3lWSG1XRXhBUEVUbFRaSmUxK25hZ0diK3J0Ky9TK1p1UE9ZNFJ0OXhVVWRNbXJ5b1lReXFwWEM0NlZwWVpMdXpxSExJTTRpaUVJdGFjcDA2WGptZ3drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODQ0MTE5CWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuODkKWU5ycngxYllOYzFUcE1oUDBCbnNJVFpXNWQ3MUorTkEvbEY4d3dMcTJCS2RiTjFoelRuRmQvM0h6VVpDQU1EYXBuNUcvbUdSZjVocXVsSHNoMnVmQkE9PQo=",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.89_darwin-aarch64.app.tar.gz"
     }
   }
 }

@@ -1,11 +1,11 @@
 {
-  "version": "0.1.87",
-  "notes": "- Mascot chat: the header buttons are shorter (Earlier, New, Dashboard) so they fit on one line; the full name shows when you point at them.",
-  "pub_date": "2026-12-09T15:40:17Z",
+  "version": "0.1.88",
+  "notes": "- Chat: Claude can archive mail and add or remove labels in a Gmail account connected in Pancracio, with Pancracio's own connection, so it no longer depends on the Google plugin of Claude Code. It asks first, and it can never send, trash or delete mail. The activity list records the account and how many threads, not their subjects.",
+  "pub_date": "2026-12-09T16:08:10Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzFPbWpzdzJEcXBUbXErZUxIbkNSOHRBUThwZkJKMmdUUWFUd1dpQjkrbmNieFI3d0xUdUVHZFRYT2QzdHV6eUV1UjVid0tGemIrSXpIQnp0OVJkNXdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODMwODA0CWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuODcKeEFOdytoQzYrbVlaMm5OdDdVNUtFaTQzSTlUUWdQdWVDY0Y4UTh4bFpqbm16ckVXWmg3NVZBWGwwNzkyYWNlUXkzQVJSQndObkFnQjFvZzIvTFVORHc9PQo=",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.87_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzdkbUhMTDNSc0ZsTnlDbzdzMDZ3QXlINFIxZ29SbWFoMWQ0aCtISkpVT21rNnZVT04wR3FFZ3E3VmlMWnZWcm4xZEluSlY5ZUU4bzUycU8rRUR2S1FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODMyNDczCWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuODgKOS82cVNCbklTOHlhdUxlRU9JNDhmcVZOVEkvYWVPdWRDOGFKOEs0dmVYSnpKN0dTcURaeXMrU096eUI0ckU0UlVmb2lzQzZiOVQ1ZW5DOW1acmQ1Q3c9PQo=",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.88_darwin-aarch64.app.tar.gz"
     }
   }
 }

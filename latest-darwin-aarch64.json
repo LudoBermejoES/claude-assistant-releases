@@ -1,11 +1,11 @@
 {
-  "version": "0.1.84",
-  "notes": "- My computers: computers that sync the same folder (for example Google Drive) pair by themselves, with no code to copy. A computer you unpair stays unpaired.",
-  "pub_date": "2026-12-09T09:50:49Z",
+  "version": "0.1.85",
+  "notes": "- Connections: a computer never deletes a token, an account or a cache because another computer does not have it. Only Remove or Disconnect on that computer deletes. Each computer keeps its own list of connections.\n- Shared settings merge setting by setting: the latest change of each one wins, and a new computer takes the existing settings instead of writing its defaults over them.",
+  "pub_date": "2026-12-09T10:59:18Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9Mb3huMDdXeXk2Njd0Z3dLUnhMc01UV1BFcUthcW02SWl2UDhlUmhDNkswZmswUERWa1NVYVozWXlMK0VmdXByOHNPMXNpVENURUpzbnpweDVxek5NcHdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODA5ODM0CWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuODQKY0lBb1B4dXNtRERsWEtudENScTVZNHEyd1YyZG1mMCtaREl2TFlkOWdCelVEQi9mM09LVHlDbWI4RlEzekJPM05HbHNra2hNek1kYmxOM3pOaDl4QXc9PQo=",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.84_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzBIT2hORW5CeW00R3pvUFlVUnViZFNBYXREUWIwdXdQaUd4OWlxNGpONTdWYVRwTDY2dVdNRGxLdGxHeHRWYm56TnVpa24wczFWc001NDFLVCtPVVE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODEzOTQxCWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuODUKMEk4ODBtREFkRUtQVXo2NlQwdUhOVXpOQm5xY0FXM3ZudUpobUUyYzBWRFhycUczYkpDd1ppYnVRa0pqOUpMbmJWaDY5RWlreFNLVjFtQ1o3ZVpJQ0E9PQo=",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.85_darwin-aarch64.app.tar.gz"
     }
   }
 }

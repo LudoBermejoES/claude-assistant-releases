@@ -1,11 +1,11 @@
 {
-  "version": "0.1.86",
-  "notes": "- Chat: **Earlier conversations**, next to New conversation, reopens a past conversation from this computer. Claude remembers it, and it stays open after a restart. If Claude Code already removed it (after 30 days), you still see the messages and what you write starts afresh.\n- Chat: when Claude Code no longer has the saved conversation, messages no longer fail with \"Claude Code stopped unexpectedly\".\n- Sync: decisions and shared settings reach your other computers about 10 seconds after you make them, instead of up to 15 minutes later.",
-  "pub_date": "2026-12-09T14:57:17Z",
+  "version": "0.1.87",
+  "notes": "- Mascot chat: the header buttons are shorter (Earlier, New, Dashboard) so they fit on one line; the full name shows when you point at them.",
+  "pub_date": "2026-12-09T15:40:17Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9Mb3o2OVVzT1loUUJ5ZitXbTVFYVpHOVduTGRyZmNmTWdBQVVNL0Z5cVBYUVdQdG9PNEtWZnV6YnVxUWR5V20xR284TlJmMjd2Y0V2dHZoemNrTk1MVkF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODI4MjIxCWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuODYKVFFSR29oU2NHYW5RTUVRTERUM0lwLytTZi93RDQ5aGlLSXdlcmpEWEJ1RUxzbmZxWFluSHJ5TUd5VGxNR2QvcXhTN3RJR2J3NG5IbnAxZ0lWWUtyQ3c9PQo=",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.86_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzFPbWpzdzJEcXBUbXErZUxIbkNSOHRBUThwZkJKMmdUUWFUd1dpQjkrbmNieFI3d0xUdUVHZFRYT2QzdHV6eUV1UjVid0tGemIrSXpIQnp0OVJkNXdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODMwODA0CWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuODcKeEFOdytoQzYrbVlaMm5OdDdVNUtFaTQzSTlUUWdQdWVDY0Y4UTh4bFpqbm16ckVXWmg3NVZBWGwwNzkyYWNlUXkzQVJSQndObkFnQjFvZzIvTFVORHc9PQo=",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.87_darwin-aarch64.app.tar.gz"
     }
   }
 }

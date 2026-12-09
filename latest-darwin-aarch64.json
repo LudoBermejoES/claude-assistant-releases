@@ -1,11 +1,11 @@
 {
-  "version": "0.1.85",
-  "notes": "- Connections: a computer never deletes a token, an account or a cache because another computer does not have it. Only Remove or Disconnect on that computer deletes. Each computer keeps its own list of connections.\n- Shared settings merge setting by setting: the latest change of each one wins, and a new computer takes the existing settings instead of writing its defaults over them.",
-  "pub_date": "2026-12-09T10:59:18Z",
+  "version": "0.1.86",
+  "notes": "- Chat: **Earlier conversations**, next to New conversation, reopens a past conversation from this computer. Claude remembers it, and it stays open after a restart. If Claude Code already removed it (after 30 days), you still see the messages and what you write starts afresh.\n- Chat: when Claude Code no longer has the saved conversation, messages no longer fail with \"Claude Code stopped unexpectedly\".\n- Sync: decisions and shared settings reach your other computers about 10 seconds after you make them, instead of up to 15 minutes later.",
+  "pub_date": "2026-12-09T14:57:17Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzBIT2hORW5CeW00R3pvUFlVUnViZFNBYXREUWIwdXdQaUd4OWlxNGpONTdWYVRwTDY2dVdNRGxLdGxHeHRWYm56TnVpa24wczFWc001NDFLVCtPVVE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODEzOTQxCWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuODUKMEk4ODBtREFkRUtQVXo2NlQwdUhOVXpOQm5xY0FXM3ZudUpobUUyYzBWRFhycUczYkpDd1ppYnVRa0pqOUpMbmJWaDY5RWlreFNLVjFtQ1o3ZVpJQ0E9PQo=",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.85_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9Mb3o2OVVzT1loUUJ5ZitXbTVFYVpHOVduTGRyZmNmTWdBQVVNL0Z5cVBYUVdQdG9PNEtWZnV6YnVxUWR5V20xR284TlJmMjd2Y0V2dHZoemNrTk1MVkF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODI4MjIxCWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuODYKVFFSR29oU2NHYW5RTUVRTERUM0lwLytTZi93RDQ5aGlLSXdlcmpEWEJ1RUxzbmZxWFluSHJ5TUd5VGxNR2QvcXhTN3RJR2J3NG5IbnAxZ0lWWUtyQ3c9PQo=",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.86_darwin-aarch64.app.tar.gz"
     }
   }
 }

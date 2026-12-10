@@ -1,11 +1,11 @@
 {
-  "version": "0.1.92",
-  "notes": "- Chat: **Delete** in Earlier conversations removes a conversation from Pancracio and from Claude Code, after a confirmation (it cannot be recovered). The current conversation cannot be deleted. The terminal app has the same with `x`.\n- Settings, Claude: **Delete unused conversations** after 30, 90 or 180 days (off by default). It runs at start and once a day and never deletes the current conversation.\n- Demo: shows SupportBee tickets, Google Chat conversations, SupportBee and Todoist connections, two inbox rules, follow-ups and earlier conversations.",
-  "pub_date": "2026-12-10T10:38:23Z",
+  "version": "0.1.93",
+  "notes": "- Terminal app: the long-conversation note with Ctrl-S for New with summary, the \"continues from a summary\" note, the Start the day with a summary and Delete unused conversations settings, and a Follow-up choice in the task form, as in the dashboard.",
+  "pub_date": "2026-12-10T11:28:53Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbytmcEVxNVZCZ0Jmblk2Rk9XYmZVUHlvYjR1VktLajgxQ1o5eDZLNUpKOUhqUVVaRFJ4bFhvdnJRVzdHM0xxNDVRaVFDc0NHUkVyWjlaWWg0NVkxcXd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODk5MDg1CWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuOTIKTHZDYlFWVzJ5VGF5NFhPOWMxQXJESlhhMXYvZjdjTk5RT29pdlVraXVqZjRPV3VjSUN6NzdzbHNQa3draFJRbVIvaEM4MmtURHhNalJ5Q011cGRKRFE9PQo=",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.92_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9Mbzh1dTZFZnlPN21FdjJsTW1DdG9wVjhNQTdZK2o1YjZsTFZ6V2tTWEVlSVhFZDh0YjJLbDJhK0pPK3NXQkFxVmJWNW9teWZFTVJmYzA3bmgwditGbGdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTAyMDkzCWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuOTMKcWpXZERUM1ZyMkJ5UUtiRVVoekdFNzJGdTRtbnJWMVIyZnNPQzhQMTh1U3BSZjcrRzZoYUoxU3ZSNWpVSVRiSWNUamhwWXhyelFPWHhIN25yanAxQmc9PQo=",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.93_darwin-aarch64.app.tar.gz"
     }
   }
 }

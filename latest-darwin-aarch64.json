@@ -1,11 +1,11 @@
 {
-  "version": "0.1.93",
-  "notes": "- Terminal app: the long-conversation note with Ctrl-S for New with summary, the \"continues from a summary\" note, the Start the day with a summary and Delete unused conversations settings, and a Follow-up choice in the task form, as in the dashboard.",
-  "pub_date": "2026-12-10T11:28:53Z",
+  "version": "0.1.94",
+  "notes": "- Chat: drop files from Finder or Explorer onto the chat (dashboard or mascot) and their full paths go into your message, quoted when they have spaces, so Claude can open them. Nothing is sent until you send.\n- Chat: write while Claude works, as in Claude Code. Your message shows as \"Waiting for Claude\" and Claude reads it as soon as its current tool calls finish, in the same answer. Stop still stops; waiting messages go next. The mascot chat keeps Send next to Stop. The terminal app does the same.\n- Goals board: cards are dragged with the pointer (Escape cancels), so file drops can work in the dashboard on every system.",
+  "pub_date": "2026-12-11T09:49:58Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9Mbzh1dTZFZnlPN21FdjJsTW1DdG9wVjhNQTdZK2o1YjZsTFZ6V2tTWEVlSVhFZDh0YjJLbDJhK0pPK3NXQkFxVmJWNW9teWZFTVJmYzA3bmgwditGbGdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTAyMDkzCWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuOTMKcWpXZERUM1ZyMkJ5UUtiRVVoekdFNzJGdTRtbnJWMVIyZnNPQzhQMTh1U3BSZjcrRzZoYUoxU3ZSNWpVSVRiSWNUamhwWXhyelFPWHhIN25yanAxQmc9PQo=",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.93_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9Mb3lYdk1UOXdCUzFGRUNvTUdLVFUxK0NUWXFBakU3cU9GOUdSUFVIRkM5OXZOYU5helVBc0JxbnJHaXliaTRjeHpsTVgxeFJmeWhqWWdoR25wcDNPVkFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTgyNTc4CWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuOTQKa0psUjVxUHUvOUUrdVhZb0ZtejNnb2xKTFlqNEtxa0VobmtWYUVoaFk1RjBna0hQdldsWkNvazhPRG5VL1Y0WmNWYmhrTXBybHM4WHBZWUdtLzhKRGc9PQo=",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.94_darwin-aarch64.app.tar.gz"
     }
   }
 }

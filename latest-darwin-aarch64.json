@@ -1,11 +1,11 @@
 {
-  "version": "0.1.96",
-  "notes": "- Tidy inbox: when it keeps giving the same label to the same sender (three threads), its report offers a \"Filter: sender \u2192 label\" button. The button opens the chat with the filter request written in, unsent; Claude still asks before creating it in Gmail. Each suggestion appears once, at most two per run.",
-  "pub_date": "2026-12-12T15:31:19Z",
+  "version": "0.1.97",
+  "notes": "- My actions: add your own procedures to Pancracio. An action is a Claude Code skill (your procedure, in `~/.pancracio/brain/.claude/skills/<id>/SKILL.md`) plus an `action.json` with its name, the request to send and an optional weekly reminder. They appear in Today, in both chats (Actions) and in the terminal app; Run starts a new conversation with the request, and Claude follows your procedure. A weekly reminder brings it up with Run.\n- In the chat, say \"save this as an action\" and Claude writes it for you (it asks first). Remove sends an action to the Trash.\n- Actions follow you: that folder now syncs between your computers like your notes and jobs.",
+  "pub_date": "2026-12-12T23:46:32Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzJsN2tCS1FlQ3A2QUpJU2VteTdCNWxZOHRvNDVYQTJZT3NHckFIRVVPY1VJL3lXdEVXOW01RFRvelMxV0Ywb0tyOEpjbHczc0oxR0Frdm44b0MyV3djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDg5NDU1CWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuOTYKZGFna3c1bkxaZFBqWFg3UkpkSnlkOGlhWUVDTVhaYi8xSXBzQnhTUXZ5U2pMbFhVQUI2Y05oU2NlSnBWa1RkdzYySzRYOUpCeUNqcHlxT01naXNxQUE9PQo=",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.96_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzJKTW1DV0NUTVRlSnVDa0E5ZHN0aUFqUDBJMmY1dmV2cDdBeVp5ZksrcDRNTUd1bDEwclU4eGtsV0o0VmY2UU5lTS9keWlYZ2xINmRpZmpsVk5mT0FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTE5MTcwCWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuOTcKMnFjRVNxcXI5c2NodmtZbzFMNjJMQnVwVGw5ZEJLR1pxa3A4UU15bjUyUVpTaDBQZEVPUE5XRkJNRzNzeDlTanRKL1Fxdi9iT2Z2ZTJjckVaQXdVQ3c9PQo=",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.97_darwin-aarch64.app.tar.gz"
     }
   }
 }

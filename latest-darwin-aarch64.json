@@ -1,11 +1,11 @@
 {
-  "version": "0.1.99",
-  "notes": "- The buttons of the \"Now\" suggestion in the mascot bubble and chat are icons now (start, snooze, not today, discard), so they fit on one row next to the \u2039 1/4 \u203a pager. Point at one to see its name. Settings, Appearance, \"Icons on suggestion buttons\" brings the text back.",
-  "pub_date": "2026-12-14T07:54:11Z",
+  "version": "0.1.100",
+  "notes": "- The mascot bubble now reacts to the pointer while you work in another app: the icon buttons show their name and the hand cursor without clicking Pancracio first.\n- Clicking Pancracio while the chat is open but another app has the focus puts the focus back in the chat box instead of closing it; a second click closes it.",
+  "pub_date": "2026-12-14T08:30:12Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzJwdVRtMFVFcmZPbC9MRFB5UTkzbVpmU3NKRU5PYWl1QVl0TkxCZFhRNFFtU0JzY1RrZkNZc0t0UlErakdyVWZ5ZmpwbWdIbnQrQy9kSWJXUHZESUE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjM0ODI0CWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuOTkKSnJnaHdldUxCdWt3QXR2a3g2VUZxQ0cybm5DYWhWZE00OUYxbU5tZlhDMFlSUEdsRjY5Ym8rYVF5OTRid2ZielllTkxNZVVyQnNFMlJMenRVUFZhQlE9PQo=",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.99_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzVBSEFZZzZjTkcvYnBuZ1cwTmZ0b0NNQUp2NFZJWDR4Lyt2TGtETFNQblVKM0NaYmg4UVZGeEtNcG4rWFkycStXOVExZWdhTkJFNWc3TnF4WGd2endzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjM2OTk0CWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuMTAwCk9DNDNQWUVPblJNWTBPaFVpWE1nZDE4RTFKOHNUVDVSWE80cU9xc1IvZTdWMTRuSDA5NThIWnQxU1ozQXZLNEUxY3NwOXZScndtY1krNmtkNFAvd0J3PT0K",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.100_darwin-aarch64.app.tar.gz"
     }
   }
 }

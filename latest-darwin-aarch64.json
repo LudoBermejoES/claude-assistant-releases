@@ -1,11 +1,11 @@
 {
-  "version": "0.1.98",
-  "notes": "- Remote access (Settings, Remote access; everything off until you turn it on, and only from the dashboard):\n  - Remote session: Start runs a Claude Code Remote Control session on this computer that you drive from the Code tab of the Claude app on your phone. It only sees Pancracio's tools (plus any MCP servers you tick) and never skips permission prompts.\n  - Private endpoint: Claude Code on your other computers can use Pancracio's tools over your Tailscale network. One token per computer, shown once, revocable. Read tools are on; tools that change something stay off until you enable them one by one; some (saving actions, Gmail filters, run, the mascot) are never remote. Recent calls are listed without their content. Disconnect all revokes everything.\n  - Claude app (phone): add Pancracio as a custom connector in claude.ai through Tailscale Funnel; you sign in with a one-time code created in Settings. Connections are listed with their time and can be revoked; a stolen token switches remote access off and warns you.\n  - Ask Pancracio from the phone: Claude on your phone can hand a request to Pancracio's chat, but nothing runs until you approve the exact text with your passkey (Face ID) on a Pancracio page. Register the passkey with a one-time code from Settings.\n  - Guide: docs/remote-access.md.\n- Security: saving an action always asks, even with auto-approve on. The mascot and task windows can no longer change settings. Activity exclusions (apps, sites, redactions) are now set per computer and no longer sync.",
-  "pub_date": "2026-12-13T15:54:44Z",
+  "version": "0.1.99",
+  "notes": "- The buttons of the \"Now\" suggestion in the mascot bubble and chat are icons now (start, snooze, not today, discard), so they fit on one row next to the \u2039 1/4 \u203a pager. Point at one to see its name. Settings, Appearance, \"Icons on suggestion buttons\" brings the text back.",
+  "pub_date": "2026-12-14T07:54:11Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzJRUlJ5d0wwYmJxR3JzRHI5amIzQkJrZzl3cU0zSFdBTE4yLzBkTVpuKzdWaWYwS3F4N3dKS01hOXVaTTVaNkNYOWVnTXluV3M3c2hyankrUTNoeUE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTc3MjQ5CWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuOTgKQWFiTUpOQUxESlhmNnZXMzl1SHQ3MFBtRkdndSswV0lFL1FjQXh4R29JUTd6S3dPQ1JaWFMyclhic2hMQU5tZzVpdk5pdmtkNG5rUFQ2MmNjbUpIQXc9PQo=",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.98_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzJwdVRtMFVFcmZPbC9MRFB5UTkzbVpmU3NKRU5PYWl1QVl0TkxCZFhRNFFtU0JzY1RrZkNZc0t0UlErakdyVWZ5ZmpwbWdIbnQrQy9kSWJXUHZESUE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjM0ODI0CWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuOTkKSnJnaHdldUxCdWt3QXR2a3g2VUZxQ0cybm5DYWhWZE00OUYxbU5tZlhDMFlSUEdsRjY5Ym8rYVF5OTRid2ZielllTkxNZVVyQnNFMlJMenRVUFZhQlE9PQo=",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.99_darwin-aarch64.app.tar.gz"
     }
   }
 }

@@ -1,11 +1,11 @@
 {
-  "version": "0.1.101",
-  "notes": "- Scheduled jobs can run on the last day of each month instead of every few minutes. If the computer is off that day, the job runs as soon as you are back. Settings \u2192 Jobs shows \"On the last day of each month\" for them.",
-  "pub_date": "2026-12-14T11:54:14Z",
+  "version": "0.1.102",
+  "notes": "- Actions have their own place in the sidebar, after Time and activity: your saved actions and the automatic ones (Tidy inbox, the monthly budget report, the digest, task sync), which used to be in Settings. \u23187 opens it and \u23188 opens Settings (\u2318, still works). \"Open the dashboard\" on a job's bubble goes straight there.",
+  "pub_date": "2026-12-14T12:28:22Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzZ5TmUzOHFJRWovSVBPZmZ1LzEvMjd6YXp3bDhaMnpjSXk0TkFuVDZsQSs4c01SM2lrRU5pVXJab0VyWnFVT2lFSXl4RmtTYmdPSDRucyt0Q01zb3cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjQ5MjI3CWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuMTAxCmxiQnpxSVBtcmFSNDBKYkVNaFFiTUJScG5pR29qay9QMkt6bXZzYVNyZTR3UlBHWks3cE5uRmoyUHBUT0hxQVRnSjErQ2FqSnFkNTZyTlR0dFFLa0FnPT0K",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.101_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzJKSmlldk04eGJlOWFzeVdxd3JKWXRyMVgvcWZHZlg1ZnhVWmkvYVdIRU1vWTV5YzA4THd3SGFsTzNFYWY0WVY0S3ZuSjR4amg2dzF2cDZnaWE3VVE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjUxMjgzCWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuMTAyClZRM2ExcXVDY3pqRVFlVDk0UW11MC9ydWVKN2ZDOEg5TUdaMXE1NmJGc3FqS2czUXZ5WGJpQ01jT01YcVYxNHpBUDhSMzdMWGh3eFVnaTVOSzBjcEFRPT0K",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.102_darwin-aarch64.app.tar.gz"
     }
   }
 }

@@ -1,11 +1,11 @@
 {
-  "version": "0.1.103",
-  "notes": "- Automatic actions can also run on a set day of each month, besides their interval (for example every week and on day 3). If the computer is off that day, they run once as soon as you are back. Actions shows \"Also on day 3 of each month\" for them.\n- New tool for Claude, `toggl_sheet_plan`: it compares a Google Sheets tab of Toggl rows with the team's Toggl time for the previous and current month and says exactly what to write so they match. It only reads Toggl and the sheet, with Pancracio's own connections, and never writes anything itself.",
-  "pub_date": "2026-12-14T15:15:57Z",
+  "version": "0.1.104",
+  "notes": "- Claude's replies in the chat, the mascot bubble and task notes are now formatted: tables, code blocks, quotes, nested lists with ticks, struck-through text and separators. Wide tables and long code lines scroll sideways instead of stretching the window, and you can scroll them with the keyboard. Images appear as links.\n- Actions is one list for saved and automatic actions, with a search box and filters (All, Automatic, Saved, Failed, Off). Failed ones come first and are marked in red. Choose one to see and change its details next to the list; in a narrow window the details take the whole width with a \"Back to actions\" button. Schedules read as words, for example \"every week, and on day 3 of each month\".",
+  "pub_date": "2026-12-17T11:17:53Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzVVZG05UFBOc0p2SlB4TVF0alJET2lUQmtrOERzV1ljejI2WVBvdlJHTjFWNndHTkx6enVXQXp5cVF4a2NIQ0NIeTlmemZzZlluOUx2UTVTaHNIdXdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjYxMzIwCWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuMTAzCkxMOUY0eVdNbUhMMGxoTHc2NnZ4MWFva2dBWXNYak10V1Mwd3NycVJNdnBpZHJmdUFZNWtiR2VsMElQdnlMa2h1TzJ2bVhnejdCTWd5Zkh2cTIzbEFRPT0K",
-      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.103_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm43WXlwQi9MbzV2SE5USGxBR3lmaGkweXBBYklqVFUwWlVraldiaG5lWUNXM0wxSjBUZVZiTk5CaXlEZkx2ZkFsODl3VlNJTXlmU0JGTDMrU0R5RWk2TVV2cCtoNXcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTA2MjU2CWZpbGU6UGFuY3JhY2lvLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuMTA0Cjc2MTQyazhBTE9Rd3pCWEszWkp6Z29BVkc4clJlNzE1U1FUU0VMdmIxU0hKV2huZnV2UGp1TkhTejlOV1U2bUxrUVU2L00yQS9meUREamRsaXczZUJ3PT0K",
+      "url": "https://raw.githubusercontent.com/LudoBermejoES/claude-assistant-releases/main/Pancracio_0.1.104_darwin-aarch64.app.tar.gz"
     }
   }
 }
